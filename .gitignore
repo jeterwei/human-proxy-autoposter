@@ -1,0 +1,21 @@
+# 機密金鑰與 Token 絕對不上傳版本控制
+.env
+autoposter/.env
+*.env
+*.local
+autoposter/run.log
+
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 影音大檔（避免撐爆 Git 空間）
+*.mp4
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.wav
+assets/brand/archive-v1/
+assets/brand/proposals/
