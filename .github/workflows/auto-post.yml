@@ -1,0 +1,70 @@
+name: 肉身代理人 — 每日中午12點四軌全自動社群發文
+
+on:
+  schedule:
+    # 每日（週一至週日）台灣時間中午 12:00（UTC 04:00）
+    # publish.mjs 自動依台灣星期分軌：一三五日=b2b｜週二=news｜週四=thu｜週六=sat
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '僅安全演練（true = 不實際發佈，false = 正式發佈下一篇）'
+        required: true
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+      track:
+        description: '指定軌道（auto = 依台灣星期自動分軌）'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - 'auto'
+          - 'b2b'
+          - 'news'
+          - 'thu'
+          - 'sat'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-next-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得最新專案與發文佇列
+        uses: actions/checkout@v4
+
+      - name: 設定 Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 執行官方 API 自動發文
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          PUBLIC_IMAGE_BASE_URL: ${{ secrets.PUBLIC_IMAGE_BASE_URL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          POST_TRACK: ${{ github.event.inputs.track || 'auto' }}
+        run: |
+          node autoposter/publish.mjs --status
+          node autoposter/publish.mjs
+
+      - name: 自動回寫已發佈狀態（避免重複發文）
+        if: ${{ (github.event.inputs.dry_run || 'false') == 'false' }}
+        run: |
+          git config user.name "AI Human Proxy Bot"
+          git config user.email "bot@humanproxy.local"
+          git add autoposter/posts-queue.json
+          if ! git diff --cached --quiet; then
+            git commit -m "auto-post: mark published post in queue"
+            git push
+          fi
