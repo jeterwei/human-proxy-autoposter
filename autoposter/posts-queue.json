@@ -83,7 +83,111 @@
           "id": "18162447940510073",
           "image_url": "https://i.ibb.co/7xXDtGyt/humanproxy-W1-02.jpg"
         }
-      }
+      },
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "pine",
+          "series": "B2B TOOL DEMO  /  EP01",
+          "kicker": "幫中小企業老闆算一筆很痛的帳",
+          "big_number": "10",
+          "number_right_lines": [
+            "萬元",
+            "一年悄悄燒掉"
+          ],
+          "punch_lines": [
+            "只為了請員工每天",
+            "把[[手寫單敲進 Excel]]"
+          ],
+          "desc_lines": [
+            "單據拍照 3 秒自動建檔實測",
+            "每天 90 分鐘縮成 5 分鐘。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "老闆平常沒算過的人事帳",
+          "title_lines": [
+            "每天打單 1.5 小時",
+            "一年其實有多貴？"
+          ],
+          "body_lines": [
+            "一個月 ＝ 33 小時。",
+            "一年 ＝ 396 小時。",
+            "光是付薪水請人「看紙打字」，",
+            "一年就燒掉快 10 萬塊。"
+          ],
+          "highlight_line": "累了手滑多打一個零，月底對帳更崩潰。"
+        },
+        {
+          "type": "phone_showcase",
+          "eyebrow": "DEMO #01 // 實測畫面",
+          "title_lines": [
+            "手機拍一張照",
+            "3 秒自動變表格"
+          ],
+          "body_lines": [
+            "不管皺巴巴的三聯式發票，",
+            "還是字跡潦草的叫貨單，",
+            "廠商、品項、金額全抓好。"
+          ],
+          "metric_pill": "90 分鐘 → 5 分鐘覆核",
+          "phone_title": "單據拍照建檔工具",
+          "phone_status": "✓ 辨識完成 · 耗時 2.8 秒",
+          "phone_rows": [
+            {
+              "label": "供應商 / 日期",
+              "value": "大昌食材批發 · 11/20",
+              "badge": "✓ 信心度 99%",
+              "status": "ok"
+            },
+            {
+              "label": "品項 01（手寫潦草）",
+              "value": "帶皮五花肉 18 斤 · $2,970",
+              "badge": "⚠ 信心度 74% 亮燈人工確認",
+              "status": "warn"
+            },
+            {
+              "label": "品項 02",
+              "value": "高山高麗菜 4 箱 · $2,720",
+              "badge": "✓ 信心度 98%",
+              "status": "ok"
+            }
+          ],
+          "phone_cta": "確認打勾 → 匯出 Excel"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "02",
+          "title_lines": [
+            "絕不讓 AI 瞎猜出包"
+          ],
+          "body_lines": [
+            "手寫字跡太潦草的欄位，",
+            "系統自動亮燈提醒人工 2 秒核對。",
+            "人負責把關，AI 負責扛苦力，",
+            "確認打勾一鍵寫進 Google Sheet。"
+          ],
+          "highlight_line": "內建防呆，才是企業敢上線的工具。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "老闆不用學 AI，不用花 50 萬買系統",
+            "本月限量開放 3 家台灣中小企業"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「免費改造」",
+          "offer_lines": [
+            "把公司最浪費時間的單據",
+            "交給肉身代理人做成工具"
+          ],
+          "save_hint": "先收藏這篇  ·  隨時歡迎私訊免費評估"
+        }
+      ]
     },
     {
       "id": "W1-03",
@@ -111,7 +215,87 @@
           "id": "18019531877988642",
           "image_url": "https://i.ibb.co/s9dnVLPm/humanproxy-W1-03.jpg"
         }
-      }
+      },
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "B2B INSIGHT  /  傳產數位化",
+          "kicker": "觀察幾十間台灣中小企業後發現",
+          "big_number": "3",
+          "number_right_lines": [
+            "種偽數位轉型",
+            "最容易拖垮團隊"
+          ],
+          "punch_lines": [
+            "別再把 [[LINE 群組]]",
+            "當成公司 ERP 了"
+          ],
+          "desc_lines": [
+            "改善這三件事不用花 50 萬買大系統，",
+            "一個輕量小工具就能先救回一半時間。"
+          ]
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "01",
+          "title_lines": [
+            "用 LINE 群組當 ERP"
+          ],
+          "body_lines": [
+            "叫貨、請款、客訴、老闆交辦，",
+            "全部塞在同一個群組裡。",
+            "三天前的報價滑半小時找不到，",
+            "檔案過期直接消失。"
+          ],
+          "highlight_line": "每天找訊息的時間，比做事還長。"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "02",
+          "title_lines": [
+            "用 Excel 當萬能資料庫"
+          ],
+          "body_lines": [
+            "一張 18 個分頁的表格，",
+            "全公司輪流複製貼上修改。",
+            "只要有人手滑刪到一格公式，",
+            "月底結帳全公司一起崩潰。"
+          ],
+          "highlight_line": "每次改錯檔，都要全體加班重對。"
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "03",
+          "title_lines": [
+            "用老員工腦袋當系統"
+          ],
+          "body_lines": [
+            "哪個客戶有特殊折扣、",
+            "哪批貨規格怎麼配，",
+            "全記在資深業務的腦子裡。"
+          ],
+          "highlight_line": "老員工一休假或離職，公司直接失憶。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "不用花 50 萬買大家學不會的大系統",
+            "從最痛的 1 個小流程切入最快"
+          ],
+          "action_verb": "留言",
+          "keyword": "「+1」",
+          "offer_lines": [
+            "誠實說，你們公司中了幾條？",
+            "全中的直接私訊我搶救"
+          ],
+          "save_hint": "先收藏這篇  ·  傳給夥伴一起檢視流程"
+        }
+      ]
     },
     {
       "id": "W1-04",
@@ -139,7 +323,88 @@
           "id": "18171733708486750",
           "image_url": "https://i.ibb.co/PG7BpF8z/humanproxy-W1-04.jpg"
         }
-      }
+      },
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "ink",
+          "series": "OPEN CALL  /  假日許願池",
+          "kicker": "如果免費送你一個客製 AI 工具",
+          "big_number": "3",
+          "number_right_lines": [
+            "家限量",
+            "免費實戰改造"
+          ],
+          "punch_lines": [
+            "星期一進公司立刻消滅",
+            "[[最折磨人的雜事]]"
+          ],
+          "desc_lines": [
+            "免收建置費，只換真實使用心得，",
+            "往右滑選一個你們公司最想消滅的流程。"
+          ]
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "WISH LIST",
+          "title": "你最想先消滅哪一件事？",
+          "items": [
+            {
+              "num": "A",
+              "title": "發票／手寫叫貨單拍照建檔",
+              "desc": "手機拍一下，3 秒自動整理進 Excel"
+            },
+            {
+              "num": "B",
+              "title": "LINE 語音自動出 PDF 報價單",
+              "desc": "用講的查價目表，10 秒吐正式報價單"
+            },
+            {
+              "num": "C",
+              "title": "LINE 24 小時客服自動分流",
+              "desc": "基本問題秒回，真要下單才通知你"
+            },
+            {
+              "num": "D",
+              "title": "其他最折磨人的手工流程",
+              "desc": "直接留言寫下你們產業的痛點！"
+            }
+          ],
+          "summary_note": "留言最多人痛的，下週直接做實測"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "為什麼開放免費改造挑戰",
+          "title_lines": [
+            "不講空泛理論",
+            "直接做出能用的工具"
+          ],
+          "body_lines": [
+            "本月限量開放 3 家 10–50 人中小企業。",
+            "免收建置費，",
+            "只需要上線試用後提供真實回饋，",
+            "並同意去識別化分享案例。"
+          ],
+          "highlight_line": "讓你零風險體驗 AI 真正省多少時間。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "不用學寫程式、不用買昂貴軟體",
+            "告訴我你們每天最煩的雜事"
+          ],
+          "action_verb": "留言",
+          "keyword": "「A / B / C」",
+          "offer_lines": [
+            "想許願或直接報名免費改造",
+            "留言或私訊肉身代理人聊聊"
+          ],
+          "save_hint": "名額僅限 3 家  ·  先收藏或立刻私訊卡位"
+        }
+      ]
     },
     {
       "id": "W2-01",
@@ -152,7 +417,89 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "pine",
+          "series": "COST AUDIT  /  殘酷算帳流",
+          "kicker": "請一位月薪 3.5 萬的行政或會計",
+          "big_number": "13",
+          "number_right_lines": [
+            "萬元",
+            "每年買複製貼上"
+          ],
+          "punch_lines": [
+            "「順便打單不花錢」",
+            "其實是[[最貴的錯覺]]"
+          ],
+          "desc_lines": [
+            "AI 只要不到 300 元 API 費的事，",
+            "算給你看公司到底多花了多少隱形成本。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "先算真實的用人成本",
+          "title_lines": [
+            "月薪 35,000 元",
+            "實質成本超過 4.3 萬"
+          ],
+          "body_lines": [
+            "加上勞健保、6% 勞退、",
+            "年終獎金與辦公空間雜支，",
+            "公司每個月的實質支出超過 43,000 元。"
+          ],
+          "highlight_line": "換算下來，實質時薪大約 245 元。"
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "2hr",
+          "title_lines": [
+            "每天 2 小時人肉搬運"
+          ],
+          "body_lines": [
+            "把 LINE 訂單複製貼上到 Excel、",
+            "把紙本發票重打進表格。",
+            "每個月花 10,780 元買複製貼上，",
+            "一年就是將近 13 萬元。"
+          ],
+          "highlight_line": "同一件事，AI API 費一年不到 300 元。"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "導入 AI 的真正意義",
+          "title_lines": [
+            "不是為了裁員",
+            "是解放活人的腦袋"
+          ],
+          "body_lines": [
+            "別再付高薪叫聰明的員工當打字機。",
+            "把零產值的重複作業交給小工具，",
+            "讓員工去服務客戶、追業績、",
+            "處理真正能幫公司賺錢的事。"
+          ],
+          "highlight_line": "省下來的時間，才是企業最大的利潤。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "想知道貴公司哪塊重複作業",
+            "最值得先做成小工具省下來？"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「算帳」",
+          "offer_lines": [
+            "我免費花 15 分鐘幫你評估",
+            "做這件事到底划不划算"
+          ],
+          "save_hint": "先收藏這篇  ·  算算公司每月省多少"
+        }
+      ]
     },
     {
       "id": "W2-02",
@@ -165,7 +512,111 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "TOOL DEMO #02  /  業務搶單",
+          "kicker": "中小企業掉單最冤枉的原因",
+          "big_number": "10",
+          "number_right_lines": [
+            "秒出單",
+            "LINE 語音報價"
+          ],
+          "punch_lines": [
+            "不是你報價太貴",
+            "而是[[比對手慢一天]]"
+          ],
+          "desc_lines": [
+            "業務在外面跑現場用講的，",
+            "AI 自動查價目表吐出正式 PDF 報價單。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "業務最痛的掉單現場",
+          "title_lines": [
+            "下午三點客人問價",
+            "晚上回公司才做 PDF"
+          ],
+          "body_lines": [
+            "業務在工地或客戶那裡忙，",
+            "心想「晚上回公司開電腦翻價目表」。",
+            "結果對手 15 分鐘就把正式報價單",
+            "丟進客人的 LINE 裡。"
+          ],
+          "highlight_line": "慢半拍，單就直接被端走了。"
+        },
+        {
+          "type": "phone_showcase",
+          "eyebrow": "DEMO #02 // LINE 語音報價",
+          "title_lines": [
+            "在 LINE 用講的",
+            "10 秒吐出 PDF"
+          ],
+          "body_lines": [
+            "說出客戶名稱、品項與數量，",
+            "自動查公司雲端最新價目表，",
+            "自動計算未稅與 5% 營業稅。"
+          ],
+          "metric_pill": "報價速度提升 10 倍",
+          "phone_title": "LINE 自動報價助理",
+          "phone_status": "✓ 已辨識語音 · 產生 PDF 報價單",
+          "phone_rows": [
+            {
+              "label": "客戶抬頭",
+              "value": "宏達室內設計有限公司",
+              "badge": "✓ 已帶入公司專屬範本",
+              "status": "ok"
+            },
+            {
+              "label": "報價品項（查表自動計價）",
+              "value": "大金分離式冷氣 × 3 組",
+              "badge": "✓ 未稅 $96,000 + 稅 5%",
+              "status": "ok"
+            },
+            {
+              "label": "同步歸檔追蹤",
+              "value": "已寫入《2026 報價總表》",
+              "badge": "✓ 含稅總計 NT$ 100,800",
+              "status": "ok"
+            }
+          ],
+          "phone_cta": "直接轉傳正式 PDF 給客戶"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "03",
+          "title_lines": [
+            "最吃這套的四大產業"
+          ],
+          "body_lines": [
+            "工程行、水電冷氣、室內設計、",
+            "批發貿易、五金材料商。",
+            "只要品項多、報價頻繁、業務常在外跑，",
+            "裝上這套立刻少掉一半單。"
+          ],
+          "highlight_line": "快對手一步報價，成交率直接翻倍。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "Demo #02 正在最後實測階段",
+            "想第一時間看實際操作影片？"
+          ],
+          "action_verb": "留言",
+          "keyword": "「報價單」",
+          "offer_lines": [
+            "做好第一時間傳實測給你看",
+            "急著想導入也歡迎直接私訊"
+          ],
+          "save_hint": "先收藏這篇  ·  傳給業務主管看"
+        }
+      ]
     },
     {
       "id": "W2-03",
@@ -178,7 +629,89 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "ink",
+          "series": "B2B AVOIDANCE  /  誠實避雷",
+          "kicker": "外包商不會主動告訴你的大實話",
+          "big_number": "3",
+          "number_right_lines": [
+            "個地雷",
+            "最容易花冤枉錢"
+          ],
+          "punch_lines": [
+            "幫台灣中小企業老闆",
+            "先省下[[幾十萬學費]]"
+          ],
+          "desc_lines": [
+            "導入 AI 前一定要先避開這三個坑，",
+            "別讓公司花大錢養出一座蚊子館。"
+          ]
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "01",
+          "title_lines": [
+            "一上來就花 50 萬",
+            "做全公司 AI 大系統"
+          ],
+          "body_lines": [
+            "實務上 90% 的大系統做到一半，",
+            "員工嫌操作複雜根本不想用。",
+            "正確做法：先花 2–3 萬只幹掉",
+            "員工最討厭的「1 件重複小事」。"
+          ],
+          "highlight_line": "上線一週大家覺得爽，再往下擴充。"
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "02",
+          "title_lines": [
+            "迷信 100% 全自動",
+            "沒留人工覆核安全閥"
+          ],
+          "body_lines": [
+            "再強的 AI 都有看錯的機率。",
+            "真正敢在公司上線的實戰工具，",
+            "一定內建低信心亮燈警告，",
+            "提醒人員花 2 秒核對打勾。"
+          ],
+          "highlight_line": "AI 扛 90% 苦力，人守最後 10% 品質。"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "03",
+          "title_lines": [
+            "買斷後沒人管維運"
+          ],
+          "body_lines": [
+            "LINE API 改版、主機異常、",
+            "想多加一個欄位時找不到原開發者，",
+            "花錢做的工具瞬間變孤兒。"
+          ],
+          "highlight_line": "小額月費包主機與維運，才用得長久。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "單點切入 · 強制人工覆核 · 專人維運",
+            "這是肉身代理人的三個堅持"
+          ],
+          "action_verb": "留言",
+          "keyword": "「踩過哪顆雷」",
+          "offer_lines": [
+            "你在公司數位化的路上",
+            "遇過最崩潰的坑是什麼？"
+          ],
+          "save_hint": "先收藏避雷清單  ·  導入系統前拿出來核對"
+        }
+      ]
     },
     {
       "id": "W2-04",
@@ -191,7 +724,73 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "SUNDAY REFLECTION  /  老闆心聲",
+          "kicker": "星期天跟幾位開公司朋友聊完",
+          "big_number": "10",
+          "number_right_lines": [
+            "次以上",
+            "每天重複的雜事"
+          ],
+          "punch_lines": [
+            "為什麼越努力的老闆",
+            "反而[[越沒時間陪家人]]？"
+          ],
+          "desc_lines": [
+            "不是你不夠努力，",
+            "是太多該交給工具跑的事全卡在活人身上。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "週末最真實的無奈",
+          "title_lines": [
+            "公司明明穩定賺錢了",
+            "吃飯手機還是響不停"
+          ],
+          "body_lines": [
+            "一下客人問價格規格、",
+            "一下業務問舊報價單在哪、",
+            "一下又要自己核對帳務。"
+          ],
+          "highlight_line": "好像永遠沒有真正下班的一天。"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "真正的卡點在哪裡",
+          "title_lines": [
+            "公司塞滿不需要動腦",
+            "卻天天吃掉 2 小時的事"
+          ],
+          "body_lines": [
+            "很多雜事規則明明很固定，",
+            "卻因為沒做成輕量小工具，",
+            "每天綁住老闆跟核心員工的注意力。"
+          ],
+          "highlight_line": "把重複 10 次以上的事抽出來交給 AI。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "把人的時間從雜事裡釋放出來",
+            "才能真正把週末還給家人"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「最黏你的雜事」",
+          "offer_lines": [
+            "這個週日你也是手機離不開工作嗎？",
+            "留言打氣，或私訊我幫你想怎麼解"
+          ],
+          "save_hint": "辛苦了老闆  ·  先收藏這篇慢慢改造流程"
+        }
+      ]
     },
     {
       "id": "W3-01",
@@ -204,7 +803,95 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "ink",
+          "series": "TOOL DEMO #03  /  24H 客服分流",
+          "kicker": "晚上 10 點半客人傳 LINE 問價格",
+          "big_number": "80",
+          "number_right_lines": [
+            "%",
+            "都是重複的 20 題"
+          ],
+          "punch_lines": [
+            "不回怕跑單、回了沒下班",
+            "交給 [[AI 24H 聰明分流]]"
+          ],
+          "desc_lines": [
+            "常見規格 AI 三秒回覆，",
+            "真要預約或下大單才摘要通知老闆本人。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "服務業與接案老闆的兩難",
+          "title_lines": [
+            "剛哄完小孩準備休息",
+            "公司 LINE 又叮咚響"
+          ],
+          "body_lines": [
+            "「請問有現貨嗎？」「施工怎麼算？」",
+            "不回：隔天早上客人早找別家下單。",
+            "秒回：全年 365 天沒有真正下班。"
+          ],
+          "highlight_line": "其實翻開紀錄，80% 都是同一批問題。"
+        },
+        {
+          "type": "phone_showcase",
+          "eyebrow": "DEMO #03 // LINE 客服分流",
+          "title_lines": [
+            "80% 基本題秒回",
+            "20% 大單轉真人"
+          ],
+          "body_lines": [
+            "營業時間、價目區間、預約規則",
+            "AI 24 小時自動精準回覆；",
+            "遇到急件或客製詢價立刻推播老闆。"
+          ],
+          "metric_pill": "半夜不漏單 · 老闆安心睡",
+          "phone_title": "LINE 24H 客服分流",
+          "phone_status": "✓ AI 自動處理 18 則 · 轉真人 2 則",
+          "phone_rows": [
+            {
+              "label": "客人 A · 22:41 詢問",
+              "value": "請問洗冷氣一台多少？週末可約嗎",
+              "badge": "✓ AI 已 3 秒回覆價目並引導填單",
+              "status": "ok"
+            },
+            {
+              "label": "客人 B · 23:15 高意向大單",
+              "value": "我們辦公室有 12 台要估價施工",
+              "badge": "⚠ 高意向急件 · 已整理摘要通知老闆",
+              "status": "warn"
+            },
+            {
+              "label": "客人 C · 00:08 詢問",
+              "value": "請問你們公司地址跟營業時間？",
+              "badge": "✓ AI 已自動秒回",
+              "status": "ok"
+            }
+          ],
+          "phone_cta": "查看高意向客戶摘要通知"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "受夠半夜還在重複複製貼上回 LINE？",
+            "這是肉身代理人招牌菜單第 3 號工具"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「AI 客服」",
+          "offer_lines": [
+            "告訴我你們最常被問的 5 題",
+            "我幫你評估導入方案"
+          ],
+          "save_hint": "先收藏這篇  ·  找回真正下班的時間"
+        }
+      ]
     },
     {
       "id": "W3-02",
@@ -217,7 +904,88 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "B2B INSIGHT  /  AI 落地真相",
+          "kicker": "常有老闆問：叫員工自己問 ChatGPT 不就好？",
+          "big_number": "3",
+          "number_right_lines": [
+            "天放棄",
+            "多三步就沒人用"
+          ],
+          "punch_lines": [
+            "免費問 ChatGPT",
+            "為什麼[[救不了公司流程]]？"
+          ],
+          "desc_lines": [
+            "「玩具級 AI」跟「傻瓜級公司工具」，",
+            "差的是員工每天願不願意打開用。"
+          ]
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "THE REALITY",
+          "title": "叫員工自己用 ChatGPT 的 4 個地獄",
+          "items": [
+            {
+              "num": "01",
+              "title": "拍照傳電腦、開網頁登入",
+              "desc": "光切換視窗就先耗掉一半耐心"
+            },
+            {
+              "num": "02",
+              "title": "每次重貼落落長的指令",
+              "desc": "少貼一句格式就整個跑掉"
+            },
+            {
+              "num": "03",
+              "title": "檢查有沒有亂碼或漏欄位",
+              "desc": "看不出來還怕貼錯被老闆罵"
+            },
+            {
+              "num": "04",
+              "title": "手動複製貼上回公司 Excel",
+              "desc": "做完五步比手打還煩，三天放棄"
+            }
+          ],
+          "summary_note": "員工不會用，也不想多開一個視窗"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "真正能落地的企業 AI 長這樣",
+          "title_lines": [
+            "藏在員工原本習慣裡",
+            "做成一鍵傻瓜按鈕"
+          ],
+          "body_lines": [
+            "丟進平常就在用的 LINE 或網頁，",
+            "按一下拍照、點一個打勾確認。",
+            "背後所有指令、格式、防呆、入表，",
+            "全部自動在背景跑完。"
+          ],
+          "highlight_line": "把 AI 變成傻瓜工具，就是肉身代理人的工作。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "別再叫員工自己學寫 Prompt 了",
+            "直接給他們一個按一下就搞定的工具"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「客製工具」",
+          "offer_lines": [
+            "把你們公司最卡的流程告訴我",
+            "我幫你做成傻瓜級小工具"
+          ],
+          "save_hint": "先收藏這篇  ·  看懂 AI 落地的關鍵差異"
+        }
+      ]
     },
     {
       "id": "W3-03",
@@ -230,7 +998,90 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "pine",
+          "series": "TRANSPARENT PRICING  /  透明報價",
+          "kicker": "不搞神秘詢價、直接講人話公開",
+          "big_number": "2",
+          "number_right_lines": [
+            "萬起",
+            "企業 AI 小工具"
+          ],
+          "punch_lines": [
+            "幫中小企業做客製工具",
+            "到底[[要花多少錢]]？"
+          ],
+          "desc_lines": [
+            "每月幫公司省下 30 小時人工，",
+            "不到 3 個月回本，後面每個月都是淨賺。"
+          ]
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "01",
+          "title_lines": [
+            "輕量單點小工具",
+            "建置 2～3.5 萬"
+          ],
+          "body_lines": [
+            "適用：發票／手寫單拍照建檔、",
+            "LINE 基礎常見問題 24H 客服。",
+            "月費維運 3,000 元／月，",
+            "含主機託管、API 監控與日常除錯。"
+          ],
+          "highlight_line": "最適合第一次導入 AI 的起手式。"
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "02",
+          "title_lines": [
+            "標準流程整合工具",
+            "建置 3.5～5.5 萬"
+          ],
+          "body_lines": [
+            "適用：LINE 語音查價目表",
+            "自動出公司專屬 PDF 報價單＋建檔追蹤。",
+            "月費維運 5,000 元／月，",
+            "含改版相容修復與小欄位微調。"
+          ],
+          "highlight_line": "不到 2～3 個月就完全賺回建置費。"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "也先講清楚我的接案底線",
+          "title_lines": [
+            "這三類專案我一律不接"
+          ],
+          "body_lines": [
+            "— 涉及銀行自動扣款與核心金流",
+            "— 大型多部門會計 ERP 系統",
+            "— 高度敏感醫療病歷個資",
+            "只做快狠準、有人工覆核的安全工具。"
+          ],
+          "highlight_line": "誠實定邊界，公司營運才 100% 安心。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "想知道貴公司的某個流程",
+            "落在哪個預算區間、多久回本？"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「估價」",
+          "offer_lines": [
+            "把流程截圖或簡單敘述丟給我",
+            "免費幫你評估最划算的做法"
+          ],
+          "save_hint": "先收藏這張公開價目表  ·  需要時直接對照"
+        }
+      ]
     },
     {
       "id": "W3-04",
@@ -243,7 +1094,88 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "INDUSTRY PLAYBOOK  /  產業拆解",
+          "kicker": "如果我開一家 15 人的水電／冷氣工程行",
+          "big_number": "3",
+          "number_right_lines": [
+            "個工具",
+            "明天立刻裝上"
+          ],
+          "punch_lines": [
+            "不買幾十萬大軟體",
+            "老闆每天[[少加班 2 小時]]"
+          ],
+          "desc_lines": [
+            "現場材料單、車上語音報價、LINE 派工收集，",
+            "滑過去看怎麼用輕量工具一次打通。"
+          ]
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "01",
+          "title_lines": [
+            "現場拍手寫材料單",
+            "3 秒進案場成本表"
+          ],
+          "body_lines": [
+            "師傅去材料行買完耗材，",
+            "手機拍一張手寫單直接上傳。",
+            "自動歸檔到對應案場成本表。"
+          ],
+          "highlight_line": "月底對帳結算，再也不怕漏請款。"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "02",
+          "title_lines": [
+            "車上 LINE 語音報價",
+            "10 秒出正式 PDF"
+          ],
+          "body_lines": [
+            "老闆看完現場直接用語音報噸數與工項。",
+            "系統查好最新工料價目表、算含稅，",
+            "馬上吐出公司抬頭 PDF 傳給業主。"
+          ],
+          "highlight_line": "搶單速度直接快同業十倍。"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "03",
+          "title_lines": [
+            "LINE 預約詢價",
+            "24H 自動收齊資訊"
+          ],
+          "body_lines": [
+            "客人半夜問洗冷氣或維修，",
+            "AI 自動先引導收齊地址、台數、照片。",
+            "整理成乾淨工單推給老闆確認派工。"
+          ],
+          "highlight_line": "不用來回問十句，打開就能派師傅。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "不換員工習慣，一週就能看到省時效果",
+            "下週日你想看我拆解哪個台灣行業？"
+          ],
+          "action_verb": "留言",
+          "keyword": "「你的行業」",
+          "offer_lines": [
+            "餐飲、美業、室內設計、批發貿易",
+            "留言許願我直接幫你拆解"
+          ],
+          "save_hint": "先收藏這篇  ·  轉傳給開工程行的朋友"
+        }
+      ]
     },
     {
       "id": "W4-01",
@@ -256,7 +1188,88 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "ink",
+          "series": "AI SAFETY  /  企業防呆與信任",
+          "kicker": "十個中小企業老闆，九個都會問這題",
+          "big_number": "2",
+          "number_right_lines": [
+            "道防線",
+            "不怕 AI 看錯出包"
+          ],
+          "punch_lines": [
+            "AI 如果看錯金額、",
+            "[[亂報價]]誰負責？"
+          ],
+          "desc_lines": [
+            "任何保證 AI 100% 零錯誤的廠商直接跳過，",
+            "看肉身代理人怎麼把防呆寫進工具裡。"
+          ]
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "01",
+          "title_lines": [
+            "信心度低於 85%",
+            "強制亮燈鎖住入帳"
+          ],
+          "body_lines": [
+            "只要偵測到手寫數字塗改、筆跡潦草，",
+            "該欄位強制亮黃框並鎖定入表按鈕。",
+            "人員花 2 秒核對打勾才能寫進 Excel。"
+          ],
+          "highlight_line": "絕不讓 AI 瞎猜少打一個零。"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "02",
+          "title_lines": [
+            "嚴格限制 AI 越權",
+            "議價一律轉真人"
+          ],
+          "body_lines": [
+            "LINE 客服只回公司核准的 FAQ 與標準價。",
+            "只要客人問「能不能算便宜一點」、",
+            "「特殊客製規格」，AI 絕不胡謅承諾。"
+          ],
+          "highlight_line": "立刻整理重點摘要通知真人老闆接手。"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "人機協作黃金比例",
+          "title_lines": [
+            "AI 扛 90% 重複苦力",
+            "人守 10% 決策品質"
+          ],
+          "body_lines": [
+            "安全與效率從來不是二選一。",
+            "設計好人機覆核機制，",
+            "才是中小企業最安心、也最省錢的用法。"
+          ],
+          "highlight_line": "敢讓你放心上線，才是真專業。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "對企業導入 AI 的資安或準確度",
+            "還有任何疑慮或想了解的地方？"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「防呆示範」",
+          "offer_lines": [
+            "我直接開實戰工具給你看",
+            "低信心攔截畫面怎麼運作"
+          ],
+          "save_hint": "先收藏這篇  ·  挑選 AI 廠商的必問檢核表"
+        }
+      ]
     },
     {
       "id": "W4-02",
@@ -269,7 +1282,82 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "30-SEC AUDIT  /  導入評估公式",
+          "kicker": "不知道公司哪些事適合做 AI 工具？",
+          "big_number": "3",
+          "number_right_lines": [
+            "個條件",
+            "30 秒自我健檢"
+          ],
+          "punch_lines": [
+            "同時符合這三條的雜事",
+            "做了幾乎 [[100% 回本]]"
+          ],
+          "desc_lines": [
+            "不符合的就留給人做，千萬別為了跟風 AI",
+            "白花冤枉錢。"
+          ]
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "GOLDEN FORMULA",
+          "title": "30 秒判斷值不值得做成 AI 工具",
+          "items": [
+            {
+              "num": "01",
+              "title": "高頻率：每週重複超過 5 次",
+              "desc": "每天打單、出報價、對帳、回相同問題"
+            },
+            {
+              "num": "02",
+              "title": "有規則：教得會新進工讀生",
+              "desc": "步驟說得出來，就能寫成穩定 AI 流程"
+            },
+            {
+              "num": "03",
+              "title": "高煩躁：每次耗時 5～30 分鐘",
+              "desc": "純複製貼上、沒成就感又容易做錯"
+            }
+          ],
+          "summary_note": "三條全中 → 三個月內幾乎 100% 回本"
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "什麼事「不要」花錢做 AI",
+          "title_lines": [
+            "一年只做兩次的事",
+            "留給人做最划算"
+          ],
+          "body_lines": [
+            "或者每次規則都不一樣、",
+            "全靠老闆臨場交情談判的決策，",
+            "千萬別為了追流行硬上自動化。"
+          ],
+          "highlight_line": "只把預算花在刀口上，才是好生意。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "腦中立刻浮現貴公司三條全中的",
+            "第一名重複雜事了嗎？"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「免費診斷」",
+          "offer_lines": [
+            "預約 15 分鐘線上需求評估",
+            "直接幫你算改這件事划不划算"
+          ],
+          "save_hint": "先收藏這張自測公式  ·  開會時拿出來盤點"
+        }
+      ]
     },
     {
       "id": "W4-03",
@@ -282,7 +1370,75 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "pine",
+          "series": "B2B PERSPECTIVE  /  競爭力真相",
+          "kicker": "這一年跑下來最深的感觸",
+          "big_number": "10",
+          "number_right_lines": [
+            "秒報價",
+            "打敗隔天回覆"
+          ],
+          "punch_lines": [
+            "不是 AI 取代人類",
+            "是有 [[AI 苦力的公司]] 贏了"
+          ],
+          "desc_lines": [
+            "客戶不在乎你懂不懂最新模型，",
+            "客戶只在乎誰回應最快、服務最穩。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "同業之間正在拉開的差距",
+          "title_lines": [
+            "當你還在加班打單",
+            "對手已經結帳陪家人"
+          ],
+          "body_lines": [
+            "你隔天早上才開電腦做報價單，",
+            "對手在車上用 LINE 10 秒就傳完成交。",
+            "你半夜睡著漏接 5 個詢價，",
+            "對手的 AI 已經幫他收完預約時段。"
+          ],
+          "highlight_line": "效率差距，就是明年的訂單差距。"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "現在是最好的進場時間",
+          "title_lines": [
+            "用幾萬塊裝上第一批",
+            "性價比最高的彎道超車"
+          ],
+          "body_lines": [
+            "台灣傳產與服務業的核心是品質與信任，",
+            "AI 永遠取代不了你。",
+            "但趁身邊同業大多還在觀望上課，",
+            "先替公司裝上真正省時間的工具最划算。"
+          ],
+          "highlight_line": "先省回來的時間，都變成了你的競爭優勢。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "ink",
+          "lead_lines": [
+            "別等對手全裝好才開始追趕",
+            "從第一個最痛的小流程開始就好"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「彎道超車」",
+          "offer_lines": [
+            "聊聊你們產業現在最耗力的環節",
+            "讓我當你的肉身代理人"
+          ],
+          "save_hint": "先收藏這篇  ·  分享給一起打拼的夥伴"
+        }
+      ]
     },
     {
       "id": "W4-04",
@@ -295,7 +1451,82 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "ink",
+          "series": "NEXT MONTH SLOTS  /  客製檔期",
+          "kicker": "一人實戰交付＋親自把關維運",
+          "big_number": "3",
+          "number_right_lines": [
+            "家名額",
+            "下月企業客製開放"
+          ],
+          "punch_lines": [
+            "幫你把公司[[最耗人力]]",
+            "的一件事徹底自動化"
+          ],
+          "desc_lines": [
+            "為了確保每套工具上線都穩、找得到真人，",
+            "下個月僅收 3 家台灣中小企業。"
+          ]
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "TOP 3 PAIN POINTS",
+          "title": "台灣老闆最常找我解決這三件事",
+          "items": [
+            {
+              "num": "01",
+              "title": "紙本單據／手寫訂單拍照建檔",
+              "desc": "3 秒辨識＋人工覆核防呆 → 一鍵進 Excel"
+            },
+            {
+              "num": "02",
+              "title": "LINE 語音自動生成 PDF 報價單",
+              "desc": "查最新價目表＋含稅計算＋自動建檔追蹤"
+            },
+            {
+              "num": "03",
+              "title": "LINE 24H 客服＋高意向分流",
+              "desc": "重複問題秒回，大單急件摘要通知老闆"
+            }
+          ],
+          "summary_note": "其他客製內部小工具也歡迎私訊評估"
+        },
+        {
+          "type": "insight",
+          "accent": "pine",
+          "eyebrow": "合作前零壓力第一步",
+          "title_lines": [
+            "先約 15 分鐘免費診斷",
+            "划算再做、不適合直說"
+          ],
+          "body_lines": [
+            "把你現在最煩的單據或流程給我看一眼。",
+            "我直接幫你拆解：",
+            "能不能做、大約預算、多久可以回本。"
+          ],
+          "highlight_line": "絕不硬推不需要的系統。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "下個月僅開放 3 家正式客製名額",
+            "額滿即排至下下個月"
+          ],
+          "action_verb": "私訊",
+          "keyword": "「預約診斷」",
+          "offer_lines": [
+            "預約 15 分鐘免費線上需求評估",
+            "把最煩的雜事交給肉身代理人"
+          ],
+          "save_hint": "先收藏這篇  ·  或直接私訊保留檔期"
+        }
+      ]
     },
     {
       "id": "SAT-01",
@@ -355,7 +1586,21 @@
           "id": "18101778236208495",
           "image_url": "https://i.ibb.co/RpSnr46k/humanproxy-NEWS-01.jpg"
         }
-      }
+      },
+      "slides": [
+        {
+          "type": "news_single",
+          "bg_image": "NEWS-01.jpg",
+          "headline_lines": [
+            "AI 進化到會[[直接看螢幕]]",
+            "自己幫你[[操作電腦]]了"
+          ],
+          "summary_lines": [
+            "過去 AI 只是軍師，現在變成會點滑鼠、填表單的數位實習生。",
+            "未來最值錢的不是打字快，而是[[誰懂得把雜事交給 AI 跑]]。"
+          ]
+        }
+      ]
     },
     {
       "id": "THU-01",
@@ -370,7 +1615,80 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_photo",
+          "bg_image": "THU-01.jpg",
+          "badge": "AI 實戰解題",
+          "lead_lines": [
+            "簽租屋合約、裝潢估價單前",
+            "拜託花 30 秒做這件事"
+          ],
+          "headline_lines": [
+            "丟給 AI 幫你",
+            "抓出 [[5 個隱藏地雷]]"
+          ],
+          "subtitle": "8 頁小字看不完，讓 AI 當你的第一道防踩雷放大鏡"
+        },
+        {
+          "type": "insight",
+          "eyebrow": "為什麼很多人簽約都踩坑",
+          "title_lines": [
+            "看到 8 頁密密麻麻",
+            "大家都是直接簽名"
+          ],
+          "body_lines": [
+            "心想「應該都制式合約吧」。",
+            "結果退租被扣押金、",
+            "或裝潢做到一半狂加價，",
+            "才發現魔鬼全藏在角落小字。"
+          ],
+          "highlight_line": "其實這件事，AI 30 秒就能幫你擋掉。"
+        },
+        {
+          "type": "step",
+          "step_num": "01",
+          "title_lines": [
+            "拍照上傳，先遮個資"
+          ],
+          "body_lines": [
+            "用手機拍下合約或估價單。",
+            "記得先馬賽克遮掉",
+            "姓名、電話與身分證字號，",
+            "再丟進 ChatGPT 或 Gemini。"
+          ],
+          "highlight_line": "保護隱私，審約效果完全不打折。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "prompt",
+          "title": "Step 02 複製指令",
+          "subtitle": "直接貼上這段話，讓 AI 扮成台灣消保顧問",
+          "box_label": "【 直接截圖複製這句指令 】",
+          "prompt_lines": [
+            "請扮演專辦台灣消保與租賃糾紛的顧問，逐條掃描這份合約：",
+            "1. 找出對我最不利的 5 個隱藏條款",
+            "2. 標出可能違反台灣定型化契約的地方",
+            "3. 給我禮貌但堅定的修改溝通話術"
+          ]
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "重大簽約仍要問正式律師",
+            "但日常防當盤子，這招超神"
+          ],
+          "action_verb": "留言",
+          "keyword": "「合約」",
+          "offer_lines": [
+            "我把完整防踩雷指令包",
+            "直接整理分享給你"
+          ],
+          "save_hint": "先收藏這篇  ·  下次簽約前直接拿出來用"
+        }
+      ]
     },
     {
       "id": "SAT-02",
@@ -385,7 +1703,117 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "WEEKEND TOOL LAB  /  實測對比",
+          "kicker": "把同一份 30 頁超亂 PDF 丟進去",
+          "big_number": "3",
+          "number_right_lines": [
+            "款 AI",
+            "實測差距超大"
+          ],
+          "punch_lines": [
+            "別再拿[[同一把菜刀]]",
+            "砍所有的工作了"
+          ],
+          "desc_lines": [
+            "ChatGPT、Perplexity、NotebookLM",
+            "30 秒看懂什麼場景該開哪一款。"
+          ]
+        },
+        {
+          "type": "step",
+          "step_num": "01",
+          "title_lines": [
+            "讀長文件、怕 AI 瞎掰",
+            "唯一推 NotebookLM"
+          ],
+          "body_lines": [
+            "它只死守你上傳的文件回答。",
+            "每一句都會標出「出自第幾頁」。",
+            "整理 50 頁報告、合約或筆記，",
+            "幾乎零胡謅，用起來最安心。"
+          ],
+          "highlight_line": "還能一鍵變中文 Podcast 通勤聽。"
+        },
+        {
+          "type": "step",
+          "step_num": "02",
+          "title_lines": [
+            "查資料、比價避業配",
+            "直接開 Perplexity"
+          ],
+          "body_lines": [
+            "想買家電、查旅遊或最新法規，",
+            "不用再開 15 個分頁躲業配文。",
+            "10 秒幫你整理優缺點比較表，",
+            "每句結論都附上真實出處連結。"
+          ],
+          "highlight_line": "就像沒廣告的升級版 Google。"
+        },
+        {
+          "type": "step",
+          "accent": "terra",
+          "step_num": "03",
+          "title_lines": [
+            "寫文案、改信件語氣",
+            "ChatGPT / Claude / Gemini"
+          ],
+          "body_lines": [
+            "這三款文字語氣最自然流暢。",
+            "適合發想創意、把雜亂筆記變提案，",
+            "或幫你寫出複雜的 Excel 公式。"
+          ],
+          "highlight_line": "當你的文字陪跑與創意搭檔最強。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "CHEAT SHEET",
+          "title": "一圖看懂 4 大場景怎麼選",
+          "items": [
+            {
+              "num": "01",
+              "title": "讀長 PDF・合約・會議紀錄",
+              "desc": "NotebookLM — 標註頁數、絕不亂掰"
+            },
+            {
+              "num": "02",
+              "title": "找資料・比價・查法規",
+              "desc": "Perplexity — 10 秒結論＋真實出處"
+            },
+            {
+              "num": "03",
+              "title": "寫文案・修信件・發想點子",
+              "desc": "ChatGPT / Claude / Gemini"
+            },
+            {
+              "num": "04",
+              "title": "30 秒把筆記變漂亮簡報",
+              "desc": "Gamma — 告別熬夜調字體對齊"
+            }
+          ],
+          "summary_note": "選對工具，每天直接省下 1 小時"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "你不用自己一個一個踩雷試錯",
+            "每週二四六幫你測好翻成人話"
+          ],
+          "action_verb": "留言",
+          "keyword": "「工具箱」",
+          "offer_lines": [
+            "把你最常用的 AI 寫在底下",
+            "我整理完整新手連結給你"
+          ],
+          "save_hint": "先收藏這份對照表  ·  上班直接照著用"
+        }
+      ]
     },
     {
       "id": "NEWS-02",
@@ -400,7 +1828,21 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "news_single",
+          "bg_image": "NEWS-02.jpg",
+          "headline_lines": [
+            "不會寫程式也能[[用講話]]",
+            "做出[[專屬小工具]]了？"
+          ],
+          "summary_lines": [
+            "矽谷爆紅的 Vibe Coding，正讓寫程式的門檻徹底崩塌。",
+            "中小企業不用花 50 萬買大系統，[[把需求講清楚就能快速落地]]。"
+          ]
+        }
+      ]
     },
     {
       "id": "THU-02",
@@ -415,7 +1857,79 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_photo",
+          "bg_image": "THU-02.jpg",
+          "badge": "AI 家庭救星",
+          "lead_lines": [
+            "終結「今天晚餐吃什麼」",
+            "別再讓冰箱青菜放到爛掉"
+          ],
+          "headline_lines": [
+            "拍張冰箱照片",
+            "30 秒生出 [[清庫存菜單]]"
+          ],
+          "subtitle": "連下班去超市只要補買哪 3 樣東西都幫你列好"
+        },
+        {
+          "type": "insight",
+          "eyebrow": "全台灣家庭每天的靈魂拷問",
+          "title_lines": [
+            "打開冰箱剩一堆菜",
+            "想半小時還是叫外送"
+          ],
+          "body_lines": [
+            "半顆高麗菜、兩根紅蘿蔔、",
+            "一盒快過期的雞蛋跟豆腐。",
+            "下班累到懶得想怎麼搭，",
+            "月底清冰箱又丟掉一堆食材。"
+          ],
+          "highlight_line": "其實拍一張照丟給 AI，30 秒直接解救。"
+        },
+        {
+          "type": "step",
+          "step_num": "01",
+          "title_lines": [
+            "打開冰箱拍一張照"
+          ],
+          "body_lines": [
+            "不用一個一個打字列食材。",
+            "直接用手機對著冰箱裡層拍一張，",
+            "上傳給 ChatGPT 或 Gemini。"
+          ],
+          "highlight_line": "連藏在角落的醬料跟半顆洋蔥都認得出來。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "prompt",
+          "title": "Step 02 複製指令",
+          "subtitle": "貼上這段話，客製你家廚房設備與口味",
+          "box_label": "【 直接截圖複製這句指令 】",
+          "prompt_lines": [
+            "這是我家冰箱目前的庫存，請設計接下來 3 天晚餐菜單：",
+            "1. 2 人份、20 分鐘內上桌、台灣家常口味",
+            "2. 優先消耗快過期與易壞的青菜食材",
+            "3. 列出下班去全聯只需要補買的最精簡 3 樣清單"
+          ]
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "還能客製「減脂版」或「小朋友不辣版」",
+            "一週少叫外送直接省上千塊"
+          ],
+          "action_verb": "留言",
+          "keyword": "「冰箱」",
+          "offer_lines": [
+            "我把這套進階生活指令包",
+            "直接整理發給你"
+          ],
+          "save_hint": "先收藏這篇  ·  傳給每天煩惱煮什麼的家人"
+        }
+      ]
     },
     {
       "id": "SAT-03",
@@ -430,7 +1944,98 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "pine",
+          "series": "WEEKEND TOOL LAB  /  無程式碼自動化",
+          "kicker": "週末花 15 分鐘認識這個免費神器",
+          "big_number": "24",
+          "number_right_lines": [
+            "小時",
+            "表單信箱自己跑"
+          ],
+          "punch_lines": [
+            "不用寫一行程式碼",
+            "讓 [[LINE、信箱、Excel]] 連動"
+          ],
+          "desc_lines": [
+            "Make 就像玩樂高積木把圓圈連起來，",
+            "設定一次，電腦全天自動幫你搬運資料。"
+          ]
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "你每天也在當人肉搬運工嗎",
+          "title_lines": [
+            "複製 Gmail → 貼 Excel",
+            "→ 再切去 LINE 通知"
+          ],
+          "body_lines": [
+            "不管是上班族、接案副業還是小店老闆，",
+            "每天都在重複這種毫無產值的動作。",
+            "其實這整串流程，",
+            "用 Make 拉一次流程圖就能全自動跑完。"
+          ],
+          "highlight_line": "免費方案就能開始玩，零程式門檻。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "3 STARTER WORKFLOWS",
+          "title": "普通人週末就能玩的 3 個自動化",
+          "items": [
+            {
+              "num": "01",
+              "title": "電子發票與帳單自動歸檔",
+              "desc": "Gmail 收到帳單 → 自動存雲端＋寫進記帳表"
+            },
+            {
+              "num": "02",
+              "title": "新客戶填單 LINE 秒通知",
+              "desc": "Google 表單填完 → AI 摘要重點 → 推播手機"
+            },
+            {
+              "num": "03",
+              "title": "每天早上 8 點 AI 產業晨報",
+              "desc": "自動抓新聞 → AI 整理 300 字重點寄信箱"
+            }
+          ],
+          "summary_note": "設定一次，24 小時全自動替你跑腿"
+        },
+        {
+          "type": "step",
+          "accent": "pine",
+          "step_num": "Pro",
+          "title_lines": [
+            "個人自己玩，公司找代理"
+          ],
+          "body_lines": [
+            "個人副業與日常整理，用 Make 自己拉積木就行。",
+            "如果公司想串接複雜報價單、",
+            "ERP 表格或客服分流又沒空研究，",
+            "直接交給肉身代理人幫你串到穩。"
+          ],
+          "highlight_line": "把時間花在更有價值的事上。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "想看 Make 零基礎第一步圖文教學",
+            "從 0 串出第一個自動化流程？"
+          ],
+          "action_verb": "留言",
+          "keyword": "「自動化」",
+          "offer_lines": [
+            "留言讓我知道你想串哪兩個軟體",
+            "我把新手入門指南整理給你"
+          ],
+          "save_hint": "先收藏這篇  ·  週末花 15 分鐘玩玩看"
+        }
+      ]
     },
     {
       "id": "NEWS-03",
@@ -445,7 +2050,21 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "news_single",
+          "bg_image": "NEWS-03.jpg",
+          "headline_lines": [
+            "查資料不再先開 Google？",
+            "[[AI 搜尋]]正在改寫習慣"
+          ],
+          "summary_lines": [
+            "受夠前 3 頁滿滿業配與廣告？AI 搜尋 10 秒整理優缺點＋真實出處。",
+            "對品牌也是大警訊：以後客人直接問 AI，[[它找得到你的真實案例嗎]]？"
+          ]
+        }
+      ]
     },
     {
       "id": "THU-03",
@@ -460,7 +2079,78 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_photo",
+          "bg_image": "THU-03.jpg",
+          "badge": "AI 溫暖實用",
+          "lead_lines": [
+            "健檢報告滿滿紅字看不懂？",
+            "出國藥妝與外文菜單霧煞煞？"
+          ],
+          "headline_lines": [
+            "拍一張照給 AI",
+            "變成 [[爸媽秒懂白話]]"
+          ],
+          "subtitle": "連回診要問醫師哪 3 個問題都先幫你準備好"
+        },
+        {
+          "type": "insight",
+          "eyebrow": "最值得教給全家人的一招",
+          "title_lines": [
+            "字每個都看得懂",
+            "合起來卻滿頭問號"
+          ],
+          "body_lines": [
+            "LDL 偏高、HbA1c、GPT 數值異常，",
+            "看完報告只覺得焦慮，",
+            "去掛號看醫生緊張到忘記問重點。"
+          ],
+          "highlight_line": "讓 AI 當你的「白話翻譯＋看診提問小抄」。"
+        },
+        {
+          "type": "step",
+          "step_num": "01",
+          "title_lines": [
+            "遮掉個資，直接拍照"
+          ],
+          "body_lines": [
+            "把健檢報告、外文保健品或日韓菜單",
+            "遮掉姓名與身分證後拍一張照。",
+            "丟進 ChatGPT 或 Gemini。"
+          ],
+          "highlight_line": "還能按語音播放，直接唸給長輩聽。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "prompt",
+          "title": "Step 02 複製指令",
+          "subtitle": "讓 AI 用最溫暖易懂的台灣白話整理",
+          "box_label": "【 直接截圖複製這句指令 】",
+          "prompt_lines": [
+            "請用連 70 歲長輩都聽得懂的台灣白話解釋這張圖片：",
+            "1. 用生活化比喻說明紅字或成分代表什麼意思",
+            "2. 列出日常飲食與生活習慣注意事項",
+            "3. 幫我準備 3 個下次回診可以請教醫師的問題"
+          ]
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "重要提醒：AI 只做白話翻譯與提問準備",
+            "診斷與用藥務必遵照專業醫師指示"
+          ],
+          "action_verb": "留言",
+          "keyword": "「長輩」",
+          "offer_lines": [
+            "我把健檢＋外文藥袋＋防詐騙",
+            "完整長輩實用指令整理給你"
+          ],
+          "save_hint": "先收藏這篇  ·  轉傳到家庭群組超實用"
+        }
+      ]
     },
     {
       "id": "SAT-04",
@@ -475,7 +2165,83 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_number",
+          "theme": "paper",
+          "series": "WEEKEND TOOL LAB  /  AI 語音實測",
+          "kicker": "早就不是以前那種平平的機器人念稿聲",
+          "big_number": "10",
+          "number_right_lines": [
+            "秒變聲",
+            "逼真到分不出來"
+          ],
+          "punch_lines": [
+            "實測新一代 AI 配音",
+            "順便教你 [[1 招防語音詐騙]]"
+          ],
+          "desc_lines": [
+            "會換氣、有情緒起伏、1 分鐘複製你的聲線，",
+            "看普通人怎麼拿來省時間＋保護家人。"
+          ]
+        },
+        {
+          "type": "prompt_list",
+          "style": "list",
+          "eyebrow": "3 PRACTICAL USES",
+          "title": "新一代 AI 語音（ElevenLabs）超神用法",
+          "items": [
+            {
+              "num": "01",
+              "title": "長文章 10 秒變專屬有聲書",
+              "desc": "堆積如山的產業筆記，開車慢跑用聽的吸收"
+            },
+            {
+              "num": "02",
+              "title": "不露臉也能出質感教學片",
+              "desc": "討厭對鏡頭錄音的專業人士，輕鬆產出品牌片"
+            },
+            {
+              "num": "03",
+              "title": "一鍵翻譯英／日／韓文出海",
+              "desc": "用你自己的聲線講出超道地母語外文配音"
+            }
+          ],
+          "summary_note": "咬字自然、會抓停頓，真的起雞皮疙瘩"
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "肉身代理人必加的防詐提醒",
+          "title_lines": [
+            "聲音幾十秒就能複製",
+            "接到親友借錢先掛斷"
+          ],
+          "body_lines": [
+            "正因為 AI 複製人聲門檻降到極低，",
+            "接到「聲音一模一樣的家人或老闆」",
+            "急著叫你匯款時，千萬先掛斷！",
+            "用原本聯絡方式回撥確認。"
+          ],
+          "highlight_line": "建議全家先約定一個「防詐通關密語」。"
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "科技用得好超省時間，懂防呆更保護家人",
+            "轉發提醒身邊長輩與同事"
+          ],
+          "action_verb": "留言",
+          "keyword": "「語音」",
+          "offer_lines": [
+            "我把實測過的 AI 語音工具清單",
+            "與防詐檢查表一起整理給你"
+          ],
+          "save_hint": "先收藏這篇  ·  記得跟家人設好通關密語"
+        }
+      ]
     },
     {
       "id": "NEWS-04",
@@ -490,7 +2256,21 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "news_single",
+          "bg_image": "NEWS-04.jpg",
+          "headline_lines": [
+            "出國像帶[[隨身雙語口譯]]",
+            "語言門檻正在[[徹底消失]]"
+          ],
+          "summary_lines": [
+            "ChatGPT Voice 與 Gemini Live 免費就能做到即時雙向口譯＋鏡頭導覽。",
+            "不只自由行點餐問路超神，[[跨國看英文規格書與廠商溝通]]也秒懂。"
+          ]
+        }
+      ]
     },
     {
       "id": "THU-04",
@@ -505,7 +2285,79 @@
       "image_url": "",
       "status": "pending",
       "published_at": null,
-      "results": null
+      "results": null,
+      "slides": [
+        {
+          "type": "cover_photo",
+          "bg_image": "THU-04.jpg",
+          "badge": "AI 職場救命",
+          "lead_lines": [
+            "終結開完 1 小時會議",
+            "還要加班重聽寫紀錄的地獄"
+          ],
+          "headline_lines": [
+            "錄音檔丟給 AI",
+            "30 秒拆出 [[待辦表格]]"
+          ],
+          "subtitle": "誰該在幾號前做什麼，比資深秘書寫得還清楚"
+        },
+        {
+          "type": "insight",
+          "accent": "terra",
+          "eyebrow": "為什麼叫 AI 摘要還是不好用",
+          "title_lines": [
+            "千萬別只打",
+            "「幫我做會議摘要」"
+          ],
+          "body_lines": [
+            "只寫摘要，AI 會吐出一堆流水帳廢話。",
+            "真正讓主管覺得你邏輯超強的秘訣，",
+            "是直接要求 AI 輸出「可執行的追蹤表格」。"
+          ],
+          "highlight_line": "把誰答應做什麼、何時交，寫得清清楚楚。"
+        },
+        {
+          "type": "step",
+          "step_num": "01",
+          "title_lines": [
+            "直接丟音檔，不用重聽"
+          ],
+          "body_lines": [
+            "把開會錄音（m4a / mp3）直接上傳到",
+            "支援音訊的 Gemini 或 NotebookLM。",
+            "不用自己邊聽邊打字耗掉整個下午。"
+          ],
+          "highlight_line": "1 小時錄音，30 秒內就能消化完畢。"
+        },
+        {
+          "type": "prompt_list",
+          "style": "prompt",
+          "title": "Step 02 複製指令",
+          "subtitle": "排除閒聊廢話，直接生出三個重點區塊",
+          "box_label": "【 直接截圖複製這句指令 】",
+          "prompt_lines": [
+            "請聽完這段會議錄音，排除閒聊與重複發言，只輸出 3 區塊：",
+            "1. 【核心決議】：本次拍板定案結論（限 5 點內）",
+            "2. 【待辦表格】：任務｜負責人｜截止日（沒講標註待確認）",
+            "3. 【未決議題】：下次會議需繼續討論或老闆裁示的爭點"
+          ]
+        },
+        {
+          "type": "cta_dark",
+          "theme": "pine",
+          "lead_lines": [
+            "公司如果想做成「錄音丟 LINE → 自動進 Notion」",
+            "也歡迎直接私訊肉身代理人客製"
+          ],
+          "action_verb": "留言",
+          "keyword": "「開會」",
+          "offer_lines": [
+            "我把這套職場準時下班指令包",
+            "直接整理分享給你"
+          ],
+          "save_hint": "先收藏這篇  ·  明天開會立刻試用"
+        }
+      ]
     }
   ]
 }

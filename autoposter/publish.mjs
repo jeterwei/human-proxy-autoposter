@@ -127,43 +127,77 @@ function getLocalCardPath(post) {
   return fs.existsSync(full) ? full : null;
 }
 
-// 解析該篇貼文的公開 HTTPS 圖卡網址（給 IG / FB 官方 API 抓取用）
-async function resolvePublicImageUrl(post, allowUpload = true) {
-  if (post.image_url && /^https?:\/\//i.test(post.image_url)) {
-    return post.image_url;
+// 取得該篇貼文的所有本機圖檔（優先讀取 cards/<ID>/01.jpg..NN.jpg 多頁輪播；否則退回單張 cards/<ID>.jpg）
+function getLocalSlidePaths(post) {
+  const slideDir = path.join(CARDS_DIR, post.id);
+  if (fs.existsSync(slideDir) && fs.statSync(slideDir).isDirectory()) {
+    const files = fs
+      .readdirSync(slideDir)
+      .filter((f) => /\.(jpe?g|png)$/i.test(f))
+      .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+      .map((f) => path.join(slideDir, f));
+    if (files.length > 0) return files;
   }
-  const cardPath = getLocalCardPath(post);
-  if (!cardPath) {
-    return "";
+  const single = getLocalCardPath(post);
+  return single ? [single] : [];
+}
+
+async function uploadToImgbb(localPath, nameTag) {
+  const base64Img = fs.readFileSync(localPath).toString("base64");
+  const params = new URLSearchParams({
+    key: process.env.IMGBB_API_KEY,
+    image: base64Img,
+    name: nameTag,
+  });
+  const res = await fetch("https://api.imgbb.com/1/upload", {
+    method: "POST",
+    body: params,
+  });
+  const json = await res.json();
+  if (!res.ok || !json.success || !json.data?.url) {
+    throw new Error(`ImgBB 上傳失敗：${json.error?.message || JSON.stringify(json)}`);
   }
-  const fileName = post.card_file || `${post.id}.jpg`;
+  return json.data.url;
+}
+
+// 解析該篇貼文的所有公開 HTTPS 圖片網址（支援單張新聞大圖與多頁輪播）
+async function resolvePublicImageUrls(post, allowUpload = true) {
+  if (Array.isArray(post.image_urls) && post.image_urls.length > 0) {
+    const valid = post.image_urls.filter((u) => /^https?:\/\//i.test(u));
+    if (valid.length > 0) return valid;
+  }
+  const localFiles = getLocalSlidePaths(post);
+  if (localFiles.length === 0) {
+    if (post.image_url && /^https?:\/\//i.test(post.image_url)) return [post.image_url];
+    return [];
+  }
+  if (localFiles.length === 1 && post.image_url && /^https?:\/\//i.test(post.image_url)) {
+    return [post.image_url];
+  }
 
   if (process.env.PUBLIC_IMAGE_BASE_URL) {
     const base = process.env.PUBLIC_IMAGE_BASE_URL.replace(/\/+$/, "");
-    return `${base}/${encodeURIComponent(fileName)}`;
+    return localFiles.map((fp) => {
+      const rel = path.relative(CARDS_DIR, fp).split(path.sep).map(encodeURIComponent).join("/");
+      return `${base}/${rel}`;
+    });
   }
 
-  if (allowUpload && cardPath && process.env.IMGBB_API_KEY) {
-    console.log(`☁️ 正在將本機大字報圖卡 (${fileName}) 上傳至免費圖床 ImgBB 供 IG 讀取...`);
-    const base64Img = fs.readFileSync(cardPath).toString("base64");
-    const params = new URLSearchParams({
-      key: process.env.IMGBB_API_KEY,
-      image: base64Img,
-      name: `humanproxy_${post.id}`,
-    });
-    const res = await fetch("https://api.imgbb.com/1/upload", {
-      method: "POST",
-      body: params,
-    });
-    const json = await res.json();
-    if (!res.ok || !json.success || !json.data?.url) {
-      throw new Error(`ImgBB 上傳失敗：${json.error?.message || JSON.stringify(json)}`);
+  if (allowUpload && process.env.IMGBB_API_KEY) {
+    const urls = [];
+    console.log(`☁️ 正在上傳 ${localFiles.length} 張圖卡至免費圖床 ImgBB 供 IG / FB 讀取...`);
+    for (let i = 0; i < localFiles.length; i++) {
+      const fp = localFiles[i];
+      const tag = localFiles.length > 1 ? `humanproxy_${post.id}_${String(i + 1).padStart(2, "0")}` : `humanproxy_${post.id}`;
+      const url = await uploadToImgbb(fp, tag);
+      console.log(`   ✅ [${i + 1}/${localFiles.length}] ${path.basename(fp)} → ${url}`);
+      urls.push(url);
+      if (i < localFiles.length - 1) await sleep(400);
     }
-    console.log(`✅ 圖卡公開網址已取得：${json.data.url}`);
-    return json.data.url;
+    return urls;
   }
 
-  return "";
+  return [];
 }
 
 function printStatus(queue) {
@@ -186,8 +220,9 @@ function printStatus(queue) {
     const warn = trackPending.length <= 1 ? " ⚠️快沒庫存" : "";
     console.log(`  [${trackKey.padEnd(4)}] ${meta.label}：剩 ${trackPending.length} 篇${warn}`);
     if (nextItem) {
-      const hasCard = getLocalCardPath(nextItem) ? "🖼️有圖卡" : "📝純文";
-      console.log(`         下一篇 → [${nextItem.id}] ${hasCard} ${nextItem.title}`);
+      const slideCount = getLocalSlidePaths(nextItem).length;
+      const mediaBadge = slideCount > 1 ? `🖼️輪播 ${slideCount} 張` : slideCount === 1 ? "🖼️單張大圖" : "📝純文";
+      console.log(`         下一篇 → [${nextItem.id}] ${mediaBadge} ${nextItem.title}`);
     }
   }
   console.log("--------------------------------------------------");
@@ -310,22 +345,77 @@ async function publishToThreads(post) {
   return { ok: true, id: pubJson.id };
 }
 
-async function publishToFacebook(post, publicImgUrl) {
+async function waitForIgContainer(containerId, token, maxAttempts = 8) {
+  for (let i = 0; i < maxAttempts; i++) {
+    await sleep(3000);
+    try {
+      const res = await fetch(
+        `https://graph.facebook.com/v21.0/${encodeURIComponent(containerId)}?fields=status_code&access_token=${encodeURIComponent(token)}`
+      );
+      const data = await res.json();
+      if (data.status_code === "FINISHED") return;
+      if (data.status_code === "ERROR" || data.status_code === "EXPIRED") {
+        throw new Error(`IG 媒體容器處理失敗 (${data.status_code})`);
+      }
+    } catch (e) {
+      if (i === maxAttempts - 1) throw e;
+    }
+  }
+}
+
+async function publishToFacebook(post, publicImgUrls) {
   const pageId = process.env.FB_PAGE_ID;
   const token = process.env.FB_PAGE_ACCESS_TOKEN;
   if (!pageId || !token) return { skipped: true, reason: "未設定 FB 粉專 Token" };
 
   const attachCard = (process.env.FB_ATTACH_CARD ?? "true") !== "false";
-  const useImage = attachCard && Boolean(publicImgUrl);
+  const urls = attachCard ? publicImgUrls : [];
   const message = post.facebook_text.trim();
 
+  // 多圖輪播相簿貼文（官方 Graph API：先上傳未公開照片取得 media_fbid，再合併發至 /feed）
+  if (urls.length > 1) {
+    const mediaFbids = [];
+    for (const imgUrl of urls) {
+      const p = new URLSearchParams({
+        url: imgUrl,
+        published: "false",
+        access_token: token,
+      });
+      const r = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(pageId)}/photos`, {
+        method: "POST",
+        body: p,
+      });
+      const j = await r.json();
+      if (!r.ok || j.error || !j.id) {
+        throw new Error(`FB 多圖上傳失敗：${j.error?.message || JSON.stringify(j)}`);
+      }
+      mediaFbids.push(j.id);
+    }
+
+    const feedParams = new URLSearchParams({ message, access_token: token });
+    mediaFbids.forEach((fid, idx) => {
+      feedParams.set(`attached_media[${idx}]`, JSON.stringify({ media_fbid: fid }));
+    });
+    const res = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(pageId)}/feed`, {
+      method: "POST",
+      body: feedParams,
+    });
+    const json = await res.json();
+    if (!res.ok || json.error || !json.id) {
+      throw new Error(`FB 多圖粉專發佈失敗：${json.error?.message || JSON.stringify(json)}`);
+    }
+    return { ok: true, id: json.id, with_image: true, image_count: mediaFbids.length };
+  }
+
+  // 單圖或純文字貼文
+  const useImage = urls.length === 1;
   const endpoint = useImage
     ? `https://graph.facebook.com/v21.0/${encodeURIComponent(pageId)}/photos`
     : `https://graph.facebook.com/v21.0/${encodeURIComponent(pageId)}/feed`;
 
   const params = new URLSearchParams({ access_token: token });
   if (useImage) {
-    params.set("url", publicImgUrl);
+    params.set("url", urls[0]);
     params.set("caption", message);
   } else {
     params.set("message", message);
@@ -336,15 +426,15 @@ async function publishToFacebook(post, publicImgUrl) {
   if (!res.ok || json.error || !json.id) {
     throw new Error(`FB 粉專發佈失敗：${json.error?.message || JSON.stringify(json)}`);
   }
-  return { ok: true, id: json.id, with_image: useImage };
+  return { ok: true, id: json.id, with_image: useImage, image_count: useImage ? 1 : 0 };
 }
 
-async function publishToInstagram(post, publicImgUrl) {
+async function publishToInstagram(post, publicImgUrls) {
   const igUserId = process.env.IG_USER_ID;
   const token = process.env.IG_ACCESS_TOKEN || process.env.FB_PAGE_ACCESS_TOKEN;
   if (!igUserId || !token) return { skipped: true, reason: "未設定 IG_USER_ID" };
-  if (!publicImgUrl) {
-    const hasCard = Boolean(getLocalCardPath(post));
+  if (!publicImgUrls || publicImgUrls.length === 0) {
+    const hasCard = getLocalSlidePaths(post).length > 0;
     return {
       skipped: true,
       reason: hasCard
@@ -353,9 +443,69 @@ async function publishToInstagram(post, publicImgUrl) {
     };
   }
 
+  const caption = post.facebook_text.trim();
+
+  // 多頁輪播（Instagram Graph API Carousel：上限 10 張）
+  if (publicImgUrls.length > 1) {
+    const sliceUrls = publicImgUrls.slice(0, 10);
+    const childIds = [];
+    for (const imgUrl of sliceUrls) {
+      const childParams = new URLSearchParams({
+        image_url: imgUrl,
+        is_carousel_item: "true",
+        access_token: token,
+      });
+      const childRes = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(igUserId)}/media`, {
+        method: "POST",
+        body: childParams,
+      });
+      const childJson = await childRes.json();
+      if (!childRes.ok || childJson.error || !childJson.id) {
+        throw new Error(`IG 建立輪播子頁失敗：${childJson.error?.message || JSON.stringify(childJson)}`);
+      }
+      childIds.push(childJson.id);
+    }
+
+    for (const cid of childIds) {
+      await waitForIgContainer(cid, token);
+    }
+
+    const carouselParams = new URLSearchParams({
+      media_type: "CAROUSEL",
+      children: childIds.join(","),
+      caption,
+      access_token: token,
+    });
+    const carouselRes = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(igUserId)}/media`, {
+      method: "POST",
+      body: carouselParams,
+    });
+    const carouselJson = await carouselRes.json();
+    if (!carouselRes.ok || carouselJson.error || !carouselJson.id) {
+      throw new Error(`IG 建立輪播容器失敗：${carouselJson.error?.message || JSON.stringify(carouselJson)}`);
+    }
+
+    await waitForIgContainer(carouselJson.id, token);
+
+    const pubParams = new URLSearchParams({
+      creation_id: carouselJson.id,
+      access_token: token,
+    });
+    const pubRes = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(igUserId)}/media_publish`, {
+      method: "POST",
+      body: pubParams,
+    });
+    const pubJson = await pubRes.json();
+    if (!pubRes.ok || pubJson.error || !pubJson.id) {
+      throw new Error(`IG 輪播發佈失敗：${pubJson.error?.message || JSON.stringify(pubJson)}`);
+    }
+    return { ok: true, id: pubJson.id, carousel: true, image_count: childIds.length, image_urls: sliceUrls };
+  }
+
+  // 單張大圖（週二新聞快訊等）
   const createParams = new URLSearchParams({
-    image_url: publicImgUrl,
-    caption: post.facebook_text.trim(),
+    image_url: publicImgUrls[0],
+    caption,
     access_token: token,
   });
   const createRes = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(igUserId)}/media`, {
@@ -367,8 +517,7 @@ async function publishToInstagram(post, publicImgUrl) {
     throw new Error(`IG 建立圖文失敗：${createJson.error?.message || JSON.stringify(createJson)}`);
   }
 
-  // 等待 IG 伺服器下載並處理圖片容器
-  await sleep(6000);
+  await waitForIgContainer(createJson.id, token);
 
   const pubParams = new URLSearchParams({
     creation_id: createJson.id,
@@ -382,7 +531,7 @@ async function publishToInstagram(post, publicImgUrl) {
   if (!pubRes.ok || pubJson.error || !pubJson.id) {
     throw new Error(`IG 發佈失敗：${pubJson.error?.message || JSON.stringify(pubJson)}`);
   }
-  return { ok: true, id: pubJson.id, image_url: publicImgUrl };
+  return { ok: true, id: pubJson.id, carousel: false, image_count: 1, image_url: publicImgUrls[0] };
 }
 
 async function main() {
@@ -415,17 +564,23 @@ async function main() {
     return;
   }
 
-  const localCard = getLocalCardPath(target);
+  const localSlides = getLocalSlidePaths(target);
+  const slideSummary =
+    localSlides.length > 1
+      ? `多圖輪播 ${localSlides.length} 張 (${target.id}/01.jpg..${String(localSlides.length).padStart(2, "0")}.jpg)`
+      : localSlides.length === 1
+      ? `單張大圖 (${path.basename(localSlides[0])})`
+      : "無";
   console.log("==================================================");
   console.log(`🚀 準備${FLAG_DRY ? "【安全演練 DRY-RUN】" : "【正式發佈】"}：[${target.id}] ${target.title}`);
   console.log(`選軌結果：${routeNote}`);
-  console.log(`分類：${target.category_label}｜圖卡：${localCard ? path.basename(localCard) : "無"}`);
+  console.log(`分類：${target.category_label}｜媒體：${slideSummary}`);
   console.log("==================================================\n");
 
   if (FLAG_DRY) {
-    console.log("----- [Threads 版本預覽] -----");
+    console.log("----- [Threads 版本預覽（純文字）] -----");
     console.log(target.threads_text);
-    console.log("\n----- [Facebook / Instagram 版本預覽] -----");
+    console.log(`\n----- [Facebook / Instagram 版本預覽（${slideSummary}）] -----`);
     console.log(target.facebook_text);
     console.log("\n--------------------------------------------------");
     console.log(`設定狀態：Threads=${Boolean(process.env.THREADS_ACCESS_TOKEN)} | FB=${Boolean(process.env.FB_PAGE_ACCESS_TOKEN)} | IG=${Boolean(process.env.IG_USER_ID)} | 圖床=${Boolean(process.env.IMGBB_API_KEY || process.env.PUBLIC_IMAGE_BASE_URL)}`);
@@ -443,11 +598,11 @@ async function main() {
     process.exit(1);
   }
 
-  let publicImgUrl = "";
+  let publicImgUrls = [];
   const needsImg = Boolean(process.env.IG_USER_ID || (process.env.FB_PAGE_ID && (process.env.FB_ATTACH_CARD ?? "true") !== "false"));
   if (needsImg) {
     try {
-      publicImgUrl = await resolvePublicImageUrl(target, true);
+      publicImgUrls = await resolvePublicImageUrls(target, true);
     } catch (err) {
       console.error(`⚠️ 圖卡上傳失敗（將改以純文字發佈 Threads/FB，並略過 IG）：${err.message}`);
     }
@@ -459,8 +614,8 @@ async function main() {
 
   for (const [name, fn] of [
     ["threads", () => publishToThreads(target)],
-    ["facebook", () => publishToFacebook(target, publicImgUrl)],
-    ["instagram", () => publishToInstagram(target, publicImgUrl)],
+    ["facebook", () => publishToFacebook(target, publicImgUrls)],
+    ["instagram", () => publishToInstagram(target, publicImgUrls)],
   ]) {
     if (target.results?.[name]?.ok) {
       successCount++;
@@ -487,7 +642,10 @@ async function main() {
     target.status = errorCount === 0 ? "published" : "partial";
     target.published_at = new Date().toISOString();
     target.results = results;
-    if (publicImgUrl) target.image_url = publicImgUrl;
+    if (publicImgUrls.length > 0) {
+      target.image_url = publicImgUrls[0];
+      target.image_urls = publicImgUrls;
+    }
     saveQueue(queue);
     console.log(`\n💾 已更新 posts-queue.json 狀態為 "${target.status}"（避免重複發文）。`);
   } else {
