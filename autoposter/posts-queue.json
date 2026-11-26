@@ -1612,10 +1612,34 @@
       "title": "原來租屋合約、裝潢估價單丟給 AI，30 秒就能幫你抓出 5 個隱藏地雷！",
       "threads_text": "很多人簽租屋合約、裝潢報價單、健身房或外包契約時，看到密密麻麻 8 頁小字就懶得看直接簽名——結果退租或驗收才發現被扣幾萬塊。\n\n其實這件事 AI 超級拿手！\n把合約拍照或上傳給 AI，只要下對這句指令：\n\n「請扮演專辦台灣消保與租賃糾紛的律師，幫我掃描這份合約：1. 找出對我最不利的 5 個條款 2. 哪些條款可能違反台灣定型化契約規定 3. 給我禮貌但堅定的修改建議說法。」\n\n30 秒就能把藏在角落的「提前解約罰金、模糊修繕責任、漏報追加費用」全部照出來！\n（重大簽約仍建議找正式律師確認，但日常防盤子這招已經救回無數冤枉錢。）\n\n你曾經因為沒細看合約踩過坑嗎？我正在整理一份《生活＋職場 20 大 AI 防踩雷實戰包》，想先拿合約避坑完整指令的留言「合約」👇",
       "facebook_text": "【🤯 原來 AI 可以解決這種問題｜簽約前必用的 30 秒防踩雷術】\n\n台灣人簽租屋合約、裝潢估價單、買車訂單、補習班或合作契約時，最常犯的錯就是看到密密麻麻的文字頭昏，想說「應該都制式合約吧」就簽下去了——等到退租被扣押金、裝潢做到一半被狂加價才欲哭無淚。\n\n其實 AI 非常擅長當你的「第一道合約放大鏡」！\n簽名之前，只要把合約或估價單拍照丟給 AI（記得以馬賽克遮掉身分證字號等個資），貼上這個提問框架：\n\n1️⃣ 請扮演熟悉台灣民法與消保法的合約顧問，幫我逐條審閱這份文件。\n2️⃣ 列出「對甲方／消費者最不利的 5 個隱藏條款或模糊字眼」（例如：沒寫明工期延誤罰則、修繕責任全推給房客、沒列明細的一式報價）。\n3️⃣ 針對每一條，直接給我「傳給房東／廠商也不會傷和氣的溝通修改話術」。\n\n實測下來，30 秒抓出的坑比一般人盯半小時還準！\n（提醒：涉及買房或大額商務契約仍務必諮詢專業律師，但日常防當盤子，這招真的超神。）\n\n我正在把這種「一般人完全沒想過、但超省錢省命」的玩法整理成《原來 AI 能這樣幫我省事＆防踩雷：20 大實戰包》！\n想先領取這招的完整複製貼上指令，底下留言「合約」👇\n\n#肉身代理人 #原來AI可以這樣用 #租屋合約 #裝潢避坑 #防踩雷 #生活駭客",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/MyLr3SQ3/humanproxy-THU-01-01.jpg",
+      "status": "published",
+      "published_at": "2026-11-26T05:01:38.326Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18122854333991123"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122097731295564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18142341664713280",
+          "carousel": true,
+          "image_count": 5,
+          "image_urls": [
+            "https://i.ibb.co/MyLr3SQ3/humanproxy-THU-01-01.jpg",
+            "https://i.ibb.co/7Bxcsv2/humanproxy-THU-01-02.jpg",
+            "https://i.ibb.co/jZZWwp7H/humanproxy-THU-01-03.jpg",
+            "https://i.ibb.co/pjQZW0dn/humanproxy-THU-01-04.jpg",
+            "https://i.ibb.co/GQZ1jfx7/humanproxy-THU-01-05.jpg"
+          ]
+        }
+      },
       "slides": [
         {
           "type": "cover_photo",
@@ -1688,6 +1712,13 @@
           ],
           "save_hint": "先收藏這篇  ·  下次簽約前直接拿出來用"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/MyLr3SQ3/humanproxy-THU-01-01.jpg",
+        "https://i.ibb.co/7Bxcsv2/humanproxy-THU-01-02.jpg",
+        "https://i.ibb.co/jZZWwp7H/humanproxy-THU-01-03.jpg",
+        "https://i.ibb.co/pjQZW0dn/humanproxy-THU-01-04.jpg",
+        "https://i.ibb.co/GQZ1jfx7/humanproxy-THU-01-05.jpg"
       ]
     },
     {
