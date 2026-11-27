@@ -414,10 +414,34 @@
       "title": "請一個月薪 3.5 萬行政，其實一年花多少錢買「複製貼上」？",
       "threads_text": "很多老闆覺得：「請員工順便打打單子、整理表格，又不花額外的錢。」\n\n其實這是最貴的錯覺。\n月薪 35,000 的員工，加上勞健保、6% 勞退、年終跟辦公空間，公司實質成本每月超過 43,000 元（實質時薪約 245 元）。\n\n如果他每天花 2 小時在把 LINE 訊息複製貼上到 Excel、把紙本單據重打一遍：\n• 每個月花 10,780 元買「人肉複製貼上」\n• 一年花 13 萬元，做 AI 只要不到 300 元 API 費就能搞定的事。\n\n導入 AI 不是為了裁員，是別再付高薪叫活人當打字機。\n\n你們公司每天花最多時間的「複製貼上」是什麼？👇",
       "facebook_text": "很多老闆常說：「請員工順便打一下單子、整理一下表單，反正已經領薪水了，又不花額外的錢。」\n\n其實，這是企業最容易忽略的一筆隱形成本。\n\n算一筆最現實的帳：\n一位月薪 35,000 元的行政或會計，加上公司負擔的勞健保、6% 勞退、年終獎金與辦公雜支，公司每個月的實質用人成本超過 43,000 元（實質時薪約 245 元）。\n\n如果他每天花 2 小時在做「把 LINE 訂單複製貼上到 Excel」、「把紙本發票重打進系統」這種零產值的機械動作：\n👉 你每個月付了 10,780 元買「複製貼上」\n👉 一年付了將近 13 萬元，去買一個 AI 只要幾百塊 API 費就能在 3 秒鐘做完的事！\n\n導入 AI 工具從來不是為了裁員，而是把員工的腦袋從「人肉打字機」解放出來，去服務客人、追業績、處理真正能幫公司賺錢的事。\n\n如果你也想算算貴公司哪一塊重複作業最值得先省下來，歡迎私訊「肉身代理人」聊聊！\n\n#肉身代理人 #人事成本 #企業管理 #中小企業 #AI自動化 #降本增效",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/gMsyfRfD/humanproxy-W2-01-01.jpg",
+      "status": "published",
+      "published_at": "2026-11-27T05:01:23.735Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "17994244050097876"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122098506621564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18053095115818379",
+          "carousel": true,
+          "image_count": 5,
+          "image_urls": [
+            "https://i.ibb.co/gMsyfRfD/humanproxy-W2-01-01.jpg",
+            "https://i.ibb.co/LXkdY6QC/humanproxy-W2-01-02.jpg",
+            "https://i.ibb.co/21Hc81SW/humanproxy-W2-01-03.jpg",
+            "https://i.ibb.co/LD2Fs0kz/humanproxy-W2-01-04.jpg",
+            "https://i.ibb.co/0pGgrKF4/humanproxy-W2-01-05.jpg"
+          ]
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -499,6 +523,13 @@
           ],
           "save_hint": "先收藏這篇  ·  算算公司每月省多少"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/gMsyfRfD/humanproxy-W2-01-01.jpg",
+        "https://i.ibb.co/LXkdY6QC/humanproxy-W2-01-02.jpg",
+        "https://i.ibb.co/21Hc81SW/humanproxy-W2-01-03.jpg",
+        "https://i.ibb.co/LD2Fs0kz/humanproxy-W2-01-04.jpg",
+        "https://i.ibb.co/0pGgrKF4/humanproxy-W2-01-05.jpg"
       ]
     },
     {
