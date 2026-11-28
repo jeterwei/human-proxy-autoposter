@@ -1762,10 +1762,35 @@
       "title": "把同一份 30 頁 PDF 丟給 3 款主流 AI，實測結果差距大到嚇死人…",
       "threads_text": "很多人問：「ChatGPT、Gemini、NotebookLM 到底差在哪？我應該用哪一個？」\n\n週末我直接拿一份 30 頁超亂的產業報告＋表格 PDF 實測了一輪，結論直接講人話：\n\n• 想「讀長文件、怕 AI 瞎掰」→ 唯一推 NotebookLM\n它死守你丟進去的資料，每句回答都標出「出自第幾頁」，幾乎零胡謅。\n\n• 想「查最新網路資訊＋比價」→ 用 Perplexity\n即時聯網整理重點＋附來源，比自己爬 10 篇部落格快 10 倍。\n\n• 想「寫文案、改信件語氣、腦力激盪」→ ChatGPT / Claude / Gemini\n當你的文字陪跑跟創意搭檔最自然。\n\n別再拿一把菜刀砍全部的東西了，選對工具效率直接翻倍！\n你平常最常用哪一款 AI？留言告訴我 👇",
       "facebook_text": "【🧰 週末實測對比｜別再拿同一款 AI 做所有事！】\n\n最常被問的問題之一：「現在 AI 工具這麼多，ChatGPT、Gemini、Claude、Perplexity、NotebookLM 到底要裝哪一個？」\n\n這週末我直接拿同一份 30 頁含複雜圖表的報告實測，幫大家整理一張「零廢話選用指南」，先收藏起來以後不用再猜：\n\n1️⃣ 讀長合約、論文、課程簡報、會議記錄 → 用 NotebookLM\n最大優點是「絕不亂編」，它只根據你上傳的文件回答，還會標註出處頁數，整理考試或公司資料超安心。\n\n2️⃣ 找資料、買東西比較評價、查旅遊與最新規定 → 用 Perplexity\n直接當成「沒廣告的升級版 Google」，問完 10 秒直接給你條列結論＋原始網頁連結。\n\n3️⃣ 寫文案、修主管信件、把亂七八糟的點子變提案 → 用 ChatGPT / Claude / Gemini\n語氣最自然，適合用來改寫文字、發想創意或寫 Excel 公式。\n\n4️⃣ 把整理好的文章 30 秒變漂亮簡報 → 用 Gamma\n直接省掉 2 小時排版地獄。\n\n我是「肉身代理人」，幫大家把複雜的 AI 生態系翻譯成最直覺的用法。你目前最常用哪一個？哪個你覺得最難用？歡迎留言分享實戰心得 👇\n\n#肉身代理人 #AI實測 #ChatGPT #NotebookLM #Perplexity #工作效率",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/nMkWpXFK/humanproxy-SAT-02-01.jpg",
+      "status": "published",
+      "published_at": "2026-11-28T04:56:52.459Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "17917244640478999"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122099249625564393",
+          "with_image": true,
+          "image_count": 6
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18151918378586574",
+          "carousel": true,
+          "image_count": 6,
+          "image_urls": [
+            "https://i.ibb.co/nMkWpXFK/humanproxy-SAT-02-01.jpg",
+            "https://i.ibb.co/zWWL2yCZ/humanproxy-SAT-02-02.jpg",
+            "https://i.ibb.co/qLsDLMdm/humanproxy-SAT-02-03.jpg",
+            "https://i.ibb.co/mVVLhvNv/humanproxy-SAT-02-04.jpg",
+            "https://i.ibb.co/Z6TKdVVT/humanproxy-SAT-02-05.jpg",
+            "https://i.ibb.co/Kc9V8XHP/humanproxy-SAT-02-06.jpg"
+          ]
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1875,6 +1900,14 @@
           ],
           "save_hint": "先收藏這份對照表  ·  上班直接照著用"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/nMkWpXFK/humanproxy-SAT-02-01.jpg",
+        "https://i.ibb.co/zWWL2yCZ/humanproxy-SAT-02-02.jpg",
+        "https://i.ibb.co/qLsDLMdm/humanproxy-SAT-02-03.jpg",
+        "https://i.ibb.co/mVVLhvNv/humanproxy-SAT-02-04.jpg",
+        "https://i.ibb.co/Z6TKdVVT/humanproxy-SAT-02-05.jpg",
+        "https://i.ibb.co/Kc9V8XHP/humanproxy-SAT-02-06.jpg"
       ]
     },
     {
