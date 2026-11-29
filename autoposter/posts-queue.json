@@ -540,10 +540,34 @@
       "title": "掉單最冤枉的原因：報價比對手慢一天",
       "threads_text": "中小企業掉單最冤枉的原因，往往不是價格比較貴，而是「報價比對手慢一天」。\n\n客人下午 3 點問價，業務在外面跑工地或拜訪客戶，心想「晚上回公司開電腦翻價目表再做 PDF 傳給他」。\n結果對手 15 分鐘就把正式報價單丟進 LINE 了，單直接被端走。\n\n這週我準備做【肉身代理人 Demo #02】：\n業務直接在 LINE「用語音講」客戶跟品項數量 → AI 自動查公司最新價目表、算含稅金額 → 10 秒直接吐出帶公司 Logo 的正式 PDF 報價單＋自動建檔！\n\n工程行、設計公司、批發商、業務老闆，這個工具你想看實測嗎？留言「報價單」👇",
       "facebook_text": "中小企業掉單最冤枉的原因，往往不是產品不好、也不是價格比別人貴，而是——「報價比對手慢半拍」。\n\n這個場景你一定很熟：\n客人下午 3 點在 LINE 問報價，業務人還在外面跑客戶或看現場，心想「等晚上回公司開電腦翻價目表、調好 Excel 排版轉 PDF 再傳給他」。\n結果競爭對手 15 分鐘就把正式報價單丟過去，單子當場被搶走！\n\n這週我正在打造【肉身代理人 Demo #02：LINE 語音自動報價小幫手】：\n✅ 業務直接在 LINE 語音或打字說出客戶與品項數量\n✅ AI 自動查公司雲端最新價目表、自動算未稅與 5% 營業稅\n✅ 10 秒內直接生成帶公司抬頭的正式 PDF 報價單，同時自動紀錄進客戶報價總表！\n\n室內設計、水電工程、批發貿易、五金材料的老闆，這個工具你會想看實測嗎？想看的話留言「報價單」，做好第一時間發給你看！\n\n#肉身代理人 #報價單 #業務工具 #LINE自動化 #中小企業 #AI實戰",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/hxz7vdKR/humanproxy-W2-02-01.jpg",
+      "status": "published",
+      "published_at": "2026-11-29T05:01:31.975Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18350114077253220"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122099979615564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18352932358252028",
+          "carousel": true,
+          "image_count": 5,
+          "image_urls": [
+            "https://i.ibb.co/hxz7vdKR/humanproxy-W2-02-01.jpg",
+            "https://i.ibb.co/PzQkcMM4/humanproxy-W2-02-02.jpg",
+            "https://i.ibb.co/ZR06Nfky/humanproxy-W2-02-03.jpg",
+            "https://i.ibb.co/ghB2Dyy/humanproxy-W2-02-04.jpg",
+            "https://i.ibb.co/wN3W9C6D/humanproxy-W2-02-05.jpg"
+          ]
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -647,6 +671,13 @@
           ],
           "save_hint": "先收藏這篇  ·  傳給業務主管看"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/hxz7vdKR/humanproxy-W2-02-01.jpg",
+        "https://i.ibb.co/PzQkcMM4/humanproxy-W2-02-02.jpg",
+        "https://i.ibb.co/ZR06Nfky/humanproxy-W2-02-03.jpg",
+        "https://i.ibb.co/ghB2Dyy/humanproxy-W2-02-04.jpg",
+        "https://i.ibb.co/wN3W9C6D/humanproxy-W2-02-05.jpg"
       ]
     },
     {
