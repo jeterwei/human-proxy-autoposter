@@ -688,10 +688,34 @@
       "title": "中小企業導入 AI 最容易花冤枉錢的 3 個地雷",
       "threads_text": "講點外包商不想讓你聽到的真話，幫老闆省下幾十萬學費：\n\n💣 地雷 1：一上來就花 50 萬做「全公司 AI 大系統」\n90% 做到一半員工覺得太複雜不愛用，直接變蚊子館。正確做法：先只花 2–3 萬幹掉「最痛的 1 件小事」，員工覺得爽了再擴充。\n\n💣 地雷 2：沒留「人工覆核」就讓 AI 全自動亂發\nAI 一定有偶爾看錯的時候，專業工具一定要設計「低信心亮黃燈提醒人 2 秒打勾」。\n\n💣 地雷 3：買完系統沒人維運\nLINE 或 API 一改版就掛掉，找不到人修直接變孤兒。\n\n所以我做工具只堅持三件事：單點切入、強制人工覆核、小額月費包維運。\n你踩過哪一顆雷？👇",
       "facebook_text": "講幾句外包軟體公司平常不會主動告訴你的大實話，幫台灣中小企業老闆省下幾十萬冤枉學費：\n\n💣 地雷一：一上來就想花 50 萬做「全公司 AI 大系統」\n實務上 90% 的大系統做到一半，員工嫌操作太複雜根本不用，最後花大錢養了一座蚊子館。\n👉 正確做法：先花 2～3 萬只幹掉「員工最討厭的 1 件重複小事」，上線一週大家覺得爽，再往下做第二個！\n\n💣 地雷二：迷信「100% 無人全自動」、沒留人工覆核\n所有 AI 模型都有極小機率辨識出錯。真正能讓企業安心上線的工具，一定要內建「異常欄位亮紅黃燈、人工 2 秒打勾確認」的安全閥。\n\n💣 地雷三：專案買斷後沒人管維運\nLINE API 改版、主機異常、想多加一個欄位時找不到原開發者，工具瞬間變孤兒。\n\n這也是為什麼「肉身代理人」堅持：單點痛點切入 ＋ 內建人工覆核 ＋ 小額月費包主機與維運監控。\n\n你在公司數位化的路上，踩過這三顆雷的哪一顆嗎？歡迎留言分享！\n\n#肉身代理人 #企業避雷 #數位轉型 #AI導入 #中小企業老闆 #系統開發",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/sJ6hV8JC/humanproxy-W2-03-01.jpg",
+      "status": "published",
+      "published_at": "2026-11-30T05:14:06.091Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18187053868431388"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122100809301564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18018113591989843",
+          "carousel": true,
+          "image_count": 5,
+          "image_urls": [
+            "https://i.ibb.co/sJ6hV8JC/humanproxy-W2-03-01.jpg",
+            "https://i.ibb.co/WWd24scD/humanproxy-W2-03-02.jpg",
+            "https://i.ibb.co/wFBTLdJX/humanproxy-W2-03-03.jpg",
+            "https://i.ibb.co/d0nm0Dts/humanproxy-W2-03-04.jpg",
+            "https://i.ibb.co/tpZt7npZ/humanproxy-W2-03-05.jpg"
+          ]
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -773,6 +797,13 @@
           ],
           "save_hint": "先收藏避雷清單  ·  導入系統前拿出來核對"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/sJ6hV8JC/humanproxy-W2-03-01.jpg",
+        "https://i.ibb.co/WWd24scD/humanproxy-W2-03-02.jpg",
+        "https://i.ibb.co/wFBTLdJX/humanproxy-W2-03-03.jpg",
+        "https://i.ibb.co/d0nm0Dts/humanproxy-W2-03-04.jpg",
+        "https://i.ibb.co/tpZt7npZ/humanproxy-W2-03-05.jpg"
       ]
     },
     {
