@@ -1038,10 +1038,25 @@
       "title": "為什麼「免費問 ChatGPT」解決不了企業流程問題？",
       "threads_text": "常有老闆問我：「我們叫員工自己打開 ChatGPT 貼上去問不就好了？幹嘛還找你做工具？」\n\n原因超現實，只有三個字：員工不會用（也不想多開一個視窗）。\n\n叫員工先拍照 → 存電腦 → 開 ChatGPT → 貼上落落長指令 → 檢查格式 → 再複製貼上回 Excel……做完比手打還煩，撐不過三天大家一定放棄。\n\n真正能讓員工天天用的 AI，必須長成「傻瓜一鍵工具」：\n丟進平常就在用的 LINE 或網頁 → 3 秒直接吐結果進公司表格。\n\n這就是「會用 ChatGPT」跟「把 AI 變成公司工具」的差別。同意嗎？",
       "facebook_text": "最近常有老闆私訊問我一個超好的問題：\n「現在 ChatGPT 免費就能用，我直接叫員工把單據或問題貼給 ChatGPT 不就好了？為什麼還需要找『肉身代理人』做成專屬工具？」\n\n答案非常現實——因為「多三個操作步驟，員工撐不過三天就會放棄」。\n\n想像一下叫忙碌的行政自己用 ChatGPT：\n1. 手機拍照傳到電腦\n2. 打開 ChatGPT 網頁登入\n3. 每次重新貼一段落落長的提示詞要求輸出表格\n4. 檢查有沒有亂碼或少欄位\n5. 手動複製貼上回公司的 Excel 調整格式\n\n做完這五步，員工心裡只會想：「算了我直接手打比較快！」\n\n真正能在中小企業落地運作的 AI，必須藏在員工原本就習慣的動作裡——點一下拍照、按一個打勾，背後所有 Prompt、欄位格式、防呆提醒、寫入 Google Sheet 全部自動跑完。\n\n把「玩具級 AI」變成「傻瓜級公司工具」，就是肉身代理人存在的意義。\n\n#肉身代理人 #ChatGPT #AI落地 #企業工具 #中小企業 #流程設計",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/BKq3nv16/humanproxy-W3-02-01.jpg",
+      "status": "partial",
+      "published_at": "2026-12-06T04:59:48.275Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "17963334777255710"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122106329421564393",
+          "with_image": true,
+          "image_count": 4
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 輪播發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1122,6 +1137,12 @@
           ],
           "save_hint": "先收藏這篇  ·  看懂 AI 落地的關鍵差異"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/BKq3nv16/humanproxy-W3-02-01.jpg",
+        "https://i.ibb.co/DDRN4LCd/humanproxy-W3-02-02.jpg",
+        "https://i.ibb.co/8gQqT7yc/humanproxy-W3-02-03.jpg",
+        "https://i.ibb.co/Fk9btxL1/humanproxy-W3-02-04.jpg"
       ]
     },
     {
