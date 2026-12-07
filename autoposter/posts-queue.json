@@ -1153,10 +1153,25 @@
       "title": "直接公開！幫中小企業做一個 AI 小工具到底多少錢？",
       "threads_text": "很多外包軟體公司喜歡把報價搞得很神秘，但「肉身代理人」講人話，直接公開透明價目區間給老闆參考：\n\n• 輕量單點工具（例：單據拍照建檔、LINE 基礎 FAQ）：\n建置費 2～3.5 萬 ＋ 月費 3,000 元（含主機、API 監控與除錯）\n\n• 標準流程整合（例：LINE 語音查價目表出 PDF 報價單＋建檔）：\n建置費 3.5～5.5 萬 ＋ 月費 5,000 元\n\n只要這個工具每月幫公司省下 30 小時人工，不到 3 個月就完全回本，後面每個月都是淨賺。\n\n（備註：核心金流、大型 ERP、醫療病歷我一律不接，只做能快狠準省時間的實戰小工具！）",
       "facebook_text": "很多軟體外包商喜歡把報價搞得很神秘，聊了三輪才跟你說「這套要 35 萬起跳」。\n\n但「肉身代理人」主打講人話、不繞彎，我直接把針對台灣中小企業的透明費用區間公開給各位老闆參考：\n\n1️⃣ 輕量單點小工具（例如：發票／手寫單拍照自動建檔、LINE 基礎常見問題客服）\n• 一次性建置費：20,000 ～ 35,000 元\n• 固定月費維運：3,000 元／月（包含雲端主機、API 監控、改版相容與日常除錯）\n\n2️⃣ 標準流程整合工具（例如：LINE 語音查價目表自動出 PDF 報價單＋自動進 Google Sheet 追蹤）\n• 一次性建置費：35,000 ～ 55,000 元\n• 固定月費維運：5,000 元／月\n\n幫老闆算一下回本速度：\n只要工具每個月幫公司省下 30 小時重複人工，不到 2～3 個月就完全回本，後面每個月省下來的時間都是純利潤！\n\n（同時也先講清楚我的接案底線：涉及銀行自動扣款、大型會計 ERP、醫療病歷個資我一律不接，且所有工具必留人工覆核機制，確保公司營運 100% 安全。）\n\n想知道貴公司的某個流程落在哪個區間？歡迎私訊我免費幫你估估看！\n\n#肉身代理人 #AI報價 #透明價格 #中小企業 #客製工具 #自動化",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/mV9pc3HV/humanproxy-W3-03-01.jpg",
+      "status": "partial",
+      "published_at": "2026-12-07T05:17:06.554Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18118850663114794"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122107454805564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 輪播發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1239,6 +1254,13 @@
           ],
           "save_hint": "先收藏這張公開價目表  ·  需要時直接對照"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/mV9pc3HV/humanproxy-W3-03-01.jpg",
+        "https://i.ibb.co/0R2fM46T/humanproxy-W3-03-02.jpg",
+        "https://i.ibb.co/JFv5xCRY/humanproxy-W3-03-03.jpg",
+        "https://i.ibb.co/CK1ZHH9X/humanproxy-W3-03-04.jpg",
+        "https://i.ibb.co/Rpx1n4WS/humanproxy-W3-03-05.jpg"
       ]
     },
     {
