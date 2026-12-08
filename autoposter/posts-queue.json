@@ -2349,10 +2349,25 @@
       "title": "AI 搜尋正在悄悄取代傳統搜尋引擎：為什麼越來越多人查資料不再先開 Google？",
       "threads_text": "不知道你有沒有發現，現在用 Google 查「OO 推薦」「日本飯店比較」「筆電怎麼選」，前面滑三頁全都是廣告、農場文跟業配開箱，想找一句真話超累。\n\n這也是為什麼「AI 搜尋引擎」（像 Perplexity、ChatGPT Search、Google AI 摘要）用戶今年大爆發！\n\n差別超明顯：\n• 傳統搜尋：給你 10 個藍色連結，你自己一個一個點進去過濾廣告。\n• AI 搜尋：它直接幫你看完 20 篇資料（包含 PTT／Reddit 真實網友評價），10 秒給你一張「優缺點比較表＋結論＋出處連結」。\n\n這不只是查資料變快，對所有開公司、做品牌的人也是大警訊：以後客人問 AI「推薦台灣哪家 OO 廠商」，AI 找得到你的真實案例嗎？\n\n老實說，你現在查資料是 Google 比較多，還是直接問 AI 比較多？👇",
       "facebook_text": "【⚡ AI 科技前線｜查資料的習慣正在徹底改寫】\n\n前幾天想買一台除濕機，打開傳統搜尋引擎查評價，點了五個網頁有四個都是置入業配文，看到最後火氣都上來了。\n後來直接改問 AI 搜尋引擎（例如 Perplexity）：「幫我整理 PTT 跟 Mobile01 近一年討論度最高的 3 款除濕機，列出大家最常抱怨的缺點與噪音實測。」\n\n10 秒鐘，一張乾淨無廣告的比較表直接攤在眼前，每個缺點旁邊還附上原始討論串連結可以點進去驗證！\n\n這股「AI 搜尋取代傳統翻頁找資料」的趨勢，帶來兩個超直接的改變：\n1️⃣ 對一般消費者：省下超多被廣告文轟炸的時間，買貴東西前先讓 AI 幫你抓負評超好用！\n2️⃣ 對中小企業與自媒體：以後客戶不一定會逛你的官網首頁，而是直接問 AI 推薦哪家服務好、案例最扎實——持續產出真實有用的內容，比砸廣告更長久。\n\n好奇做個小調查：你現在遇到生活或工作問題，第一反應是開 Google，還是直接打開 AI 問？留言告訴我 👇\n\n#肉身代理人 #AI搜尋 #Perplexity #Google #科技趨勢 #消費避雷",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/nMFB2qGd/humanproxy-NEWS-03.jpg",
+      "status": "partial",
+      "published_at": "2026-12-08T05:02:19.380Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18031094030925016"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "122108599581564393",
+          "with_image": true,
+          "image_count": 1
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "news_single",
@@ -2366,6 +2381,9 @@
             "對品牌也是大警訊：以後客人直接問 AI，[[它找得到你的真實案例嗎]]？"
           ]
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/nMFB2qGd/humanproxy-NEWS-03.jpg"
       ]
     },
     {
