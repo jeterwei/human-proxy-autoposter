@@ -1271,10 +1271,25 @@
       "title": "如果我開一家「水電／冷氣工程行」，明天立刻做這 3 個 AI 工具",
       "threads_text": "如果今天我接手一家 15 人的冷氣／水電工程行，明天上班第一件事，我立刻用 AI 裝上這 3 個小工具：\n\n1️⃣ 師傅在現場拍「手寫材料單／估價單」→ 3 秒自動進公司成本表，月底不再漏請款。\n2️⃣ 老闆在 LINE 用講的報冷氣噸數跟施工項目 → 10 秒自動出帶公司抬頭的正式 PDF 報價單。\n3️⃣ LINE 客人問「清洗保養多少錢」「可約哪天」→ AI 24 小時先收完地址、台數、照片，老闆只要點確認派工。\n\n光這三件，老闆跟老闆娘每天至少少加班 2 小時。\n\n下週日你想看我拆解哪一個台灣行業？（餐飲、診所、室內設計、批發…留言許願！）👇",
       "facebook_text": "【如果我開這家公司，我會這樣用 AI】EP01：冷氣／水電工程行\n\n很多工程行老闆每天早上跑工地、晚上回家還要陪老闆娘算材料單、手打報價單、回客人 LINE 預約，忙到半夜兩點。\n\n如果今天給我 1 週時間幫一家 15 人的工程行做輕量 AI 改造，完全不換原本習慣，我會優先裝這 3 個小工具：\n\n1️⃣ 現場單據拍照自動建檔\n師傅去材料行買完耗材，手機對著手寫單拍一張丟上來，3 秒自動辨識歸檔到該案場成本表，月底對帳再也不漏單。\n\n2️⃣ LINE 語音 10 秒自動出 PDF 報價單\n老闆看完現場在車上直接語音說品項數量，系統查好最新工料價目表，馬上產出正式 PDF 傳給業主，搶單快對手十倍。\n\n3️⃣ LINE 預約詢價自動收集器\n客人半夜私訊問洗冷氣或維修，AI 自動引導他先填地址、機型照片與方便時段，整理成一張乾淨工單推給老闆派工。\n\n不花幾十萬買複雜軟體，每天直接替老闆跟會計省回 2 小時！\n\n下個週末你想看「肉身代理人」拆解哪一個台灣產業？歡迎在底下留言你的行業（餐飲、美業、室內設計、批發零售、貿易商都可以）👇\n\n#肉身代理人 #工程行 #冷氣維修 #傳產轉型 #AI工具 #中小企業",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/j2MK39P/humanproxy-W3-04-01.jpg",
+      "status": "partial",
+      "published_at": "2026-12-09T05:27:32.758Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18119879291468253"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122109233559564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 輪播發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1355,6 +1370,13 @@
           ],
           "save_hint": "先收藏這篇  ·  轉傳給開工程行的朋友"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/j2MK39P/humanproxy-W3-04-01.jpg",
+        "https://i.ibb.co/JjXgDD0Y/humanproxy-W3-04-02.jpg",
+        "https://i.ibb.co/ynD30vKG/humanproxy-W3-04-03.jpg",
+        "https://i.ibb.co/1GXGfTKT/humanproxy-W3-04-04.jpg",
+        "https://i.ibb.co/wFBDvn20/humanproxy-W3-04-05.jpg"
       ]
     },
     {
