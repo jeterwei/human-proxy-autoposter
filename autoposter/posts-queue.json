@@ -1387,10 +1387,25 @@
       "title": "老闆最怕問的一句話：「AI 如果辨識錯、報錯價怎麼辦？」",
       "threads_text": "跟台灣中小企業老闆聊 AI，10 個裡面有 9 個一定會問：\n「如果 AI 看錯發票金額，或在 LINE 上跟客人報錯價，誰負責？」\n\n問得太好了！這就是為什麼「肉身代理人」做工具絕對不吹牛說 100% 零錯誤，而是直接把「雙重防呆」寫進工具裡：\n\n🛡️ 防呆 1：只要字跡潦草或信心分數低於 85%，欄位強制亮黃紅燈，系統鎖住不給入帳，逼人工 2 秒看一眼。\n🛡️ 防呆 2：LINE 客服只回標準價目與 FAQ，遇到客製報價或議價一律不瞎掰，自動轉給真人老闆。\n\nAI 負責做掉 90% 的苦力，人負責做最後 10% 的把關，這才叫安心省錢。",
       "facebook_text": "跟中小企業老闆聊 AI 工具，十位裡面有九位最擔心的問題一模一樣：\n「聽起來很省時間沒錯，但如果 AI 辨識發票少看一個零，或者在 LINE 上亂答應客人折扣，出包怎麼辦？」\n\n這個擔心非常合理！任何跟你保證「AI 100% 絕對不會出錯」的廠商，建議你直接轉頭就走。\n\n在「肉身代理人」交付的每一個企業工具裡，我都把「人機協作防呆（Human-in-the-Loop）」當成標配：\n\n🛡️ 第一道防線：低信心主動亮燈警告\n像單據拍照建檔工具，只要偵測到手寫數字塗改、筆跡太潦草（AI 信心度低於 85%），欄位會強制亮黃框並鎖定入表按鈕，人員花 2 秒核對打勾才能寫進 Excel。\n\n🛡️ 第二道防線：嚴格限制 AI 越權\nLINE 客服工具只回答公司核准的 FAQ 與標準價目；只要客人問到「能不能算便宜一點」「特殊客製規格」，AI 絕不胡謅承諾，而是立刻整理對話重點轉通知真人老闆！\n\n讓 AI 扛下 90% 的重複苦力，讓人類輕鬆守住最後 10% 的決策品質——這才是中小企業最安全、也最省錢的 AI 用法。\n\n#肉身代理人 #AI安全 #企業風控 #中小企業 #流程自動化 #實戰經驗",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/bjzkzKs7/humanproxy-W4-01-01.jpg",
+      "status": "partial",
+      "published_at": "2026-12-11T05:34:09.214Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18036804479880736"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122110290939564393",
+          "with_image": true,
+          "image_count": 5
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 輪播發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1471,6 +1486,13 @@
           ],
           "save_hint": "先收藏這篇  ·  挑選 AI 廠商的必問檢核表"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/bjzkzKs7/humanproxy-W4-01-01.jpg",
+        "https://i.ibb.co/qbWxf0r/humanproxy-W4-01-02.jpg",
+        "https://i.ibb.co/mCpf2Zyw/humanproxy-W4-01-03.jpg",
+        "https://i.ibb.co/S7G67RRK/humanproxy-W4-01-04.jpg",
+        "https://i.ibb.co/Hp4wDx29/humanproxy-W4-01-05.jpg"
       ]
     },
     {
