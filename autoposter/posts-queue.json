@@ -1503,10 +1503,25 @@
       "title": "怎麼判斷你們公司的流程「值不值得」做成 AI 工具？",
       "threads_text": "幫大家整理一個超簡單的「30 秒自測公式」，一秒判斷貴公司某件事值不值得找 AI 改造：\n\n只要同時符合以下 3 條，做了幾乎 100% 回本：\n1️⃣ 每週重複做超過 5 次（例如打單、出報價、整理對帳、回相同問題）\n2️⃣ 規則說得出來（能教給新進工讀生照步驟做，就一定能交給 AI 做）\n3️⃣ 每次耗時 5～30 分鐘、大家做完都覺得超煩超浪費生命\n\n相反地，如果一年只做一次、每次規則都不一樣，那就人工做就好，別亂花錢！\n\n想想看，你們公司符合這 3 條的第一名工作是什麼？👇",
       "facebook_text": "很多老闆私訊我說：「我知道我們公司很忙，但不知道哪些事情適合用 AI，哪些不適合？」\n\n分享一個我幫企業做需求診斷時最常用的【30 秒自測黃金公式】。只要某項工作同時符合以下 3 個條件，做成 AI 小工具幾乎 100% 在三個月內回本：\n\n✅ 條件 1（高頻率）：每週至少重複做 5 次以上（例如每天打叫貨單、出報價單、整理客戶資料、回重複客服）。\n✅ 條件 2（有規則）：這件事的步驟「教得會新進工讀生」，不需要高深商業直覺，就能寫成 AI 流程。\n✅ 條件 3（高煩躁）：員工每次做都要花 5～30 分鐘複製貼上，做完既沒成就感又容易出錯。\n\n反過來說，如果一件事一年只做兩次、或者全靠老闆臨場交情談判，那就留給人做，千萬別為了跟風 AI 而亂花錢！\n\n現在腦中馬上浮現貴公司「完全符合這 3 條」的第一名雜事了嗎？歡迎留言或私訊「肉身代理人」，我免費花 15 分鐘幫你評估怎麼改最划算！\n\n#肉身代理人 #AI評估 #中小企業 #流程優化 #企業顧問 #降本增效",
-      "image_url": "",
-      "status": "pending",
-      "published_at": null,
-      "results": null,
+      "image_url": "https://i.ibb.co/Fbf9WrsG/humanproxy-W4-02-01.jpg",
+      "status": "partial",
+      "published_at": "2026-12-13T05:58:07.360Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18000577848019022"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122111151843564393",
+          "with_image": true,
+          "image_count": 4
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 輪播發佈失敗：Application request limit reached"
+        }
+      },
       "slides": [
         {
           "type": "cover_number",
@@ -1581,6 +1596,12 @@
           ],
           "save_hint": "先收藏這張自測公式  ·  開會時拿出來盤點"
         }
+      ],
+      "image_urls": [
+        "https://i.ibb.co/Fbf9WrsG/humanproxy-W4-02-01.jpg",
+        "https://i.ibb.co/203h6FMg/humanproxy-W4-02-02.jpg",
+        "https://i.ibb.co/S48fCqDg/humanproxy-W4-02-03.jpg",
+        "https://i.ibb.co/JWwTHgMs/humanproxy-W4-02-04.jpg"
       ]
     },
     {
