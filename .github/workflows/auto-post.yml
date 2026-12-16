@@ -1,9 +1,8 @@
-name: 肉身代理人 — 每日中午12點四軌全自動社群發文
+name: 肉身代理人 — 每日中午12點反業配家電＆3C避雷自動發文
 
 on:
   schedule:
     # 每日（週一至週日）台灣時間中午 12:00（UTC 04:00）
-    # publish.mjs 自動依台灣星期分軌：一三五日=b2b｜週二=news｜週四=thu｜週六=sat
     - cron: '0 4 * * *'
   workflow_dispatch:
     inputs:
@@ -16,16 +15,13 @@ on:
           - 'true'
           - 'false'
       track:
-        description: '指定軌道（auto = 依台灣星期自動分軌）'
+        description: '指定軌道（auto = 每日順序發佈下一篇避雷貼文）'
         required: false
         default: 'auto'
         type: choice
         options:
           - 'auto'
-          - 'b2b'
-          - 'news'
-          - 'thu'
-          - 'sat'
+          - 'guide'
 
 permissions:
   contents: write

@@ -57,6 +57,7 @@ const TRACK_ARG = (
   .toLowerCase();
 
 const TRACK_META = {
+  guide: { label: "每日 12:00｜反業配家電＆3C 避雷 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
   b2b: { label: "一三五日｜企業實戰 (b2b)", weekdays: ["一", "三", "五", "日"] },
   news: { label: "週二｜AI 科技前線 (news)", weekdays: ["二"] },
   thu: { label: "週四｜原來 AI 能解這問題 (thu)", weekdays: ["四"] },
@@ -90,6 +91,12 @@ function pickNextPost(queue, requestedTrack = "") {
   if (pending.length === 0) return { post: null, resolvedTrack: "", fallback: false };
 
   const todayInfo = getTaipeiWeekdayInfo();
+  // 若佇列為單一每日主線（如 buying-guide 的 "guide" 軌），直接依順序每日發佈下一篇！
+  const guidePending = pending.filter((p) => getPostTrack(p) === "guide");
+  if (guidePending.length > 0 && (!requestedTrack || requestedTrack === "auto" || requestedTrack === "guide")) {
+    return { post: guidePending[0], resolvedTrack: "guide", fallback: false, todayInfo };
+  }
+
   const desiredTrack = requestedTrack && requestedTrack !== "auto" ? requestedTrack : todayInfo.track;
 
   // 優先在目標軌道中挑選：若有 priority="hot"（例：當週即時新聞）優先發佈
@@ -100,7 +107,7 @@ function pickNextPost(queue, requestedTrack = "") {
   }
 
   // 防開天窗備援：若該軌已發完，自動順延從其他待發軌道補位
-  const fallbackOrder = ["news", "thu", "sat", "b2b"].filter((t) => t !== desiredTrack);
+  const fallbackOrder = ["guide", "news", "thu", "sat", "b2b"].filter((t) => t !== desiredTrack);
   for (const fbTrack of fallbackOrder) {
     const candidate = pending.find((p) => getPostTrack(p) === fbTrack);
     if (candidate) {
@@ -342,7 +349,39 @@ async function publishToThreads(post) {
   if (!pubRes.ok || pubJson.error || !pubJson.id) {
     throw new Error(`Threads 發佈失敗：${pubJson.error?.message || JSON.stringify(pubJson)}`);
   }
-  return { ok: true, id: pubJson.id };
+
+  // 若貼文設有 threads_reply（例如留言區補放 ?cat=... 避雷選品庫連結），自動發出第 1 則留言！
+  let replyId = null;
+  if (post.threads_reply && post.threads_reply.trim()) {
+    try {
+      await sleep(2500);
+      let replyText = post.threads_reply.trim();
+      if (replyText.length > 495) replyText = replyText.slice(0, 492) + "...";
+      const rcRes = await fetch(`https://graph.threads.net/v1.0/${encodeURIComponent(userId)}/threads`, {
+        method: "POST",
+        body: new URLSearchParams({
+          media_type: "TEXT",
+          text: replyText,
+          reply_to_id: pubJson.id,
+          access_token: token,
+        }),
+      });
+      const rcJson = await rcRes.json();
+      if (rcRes.ok && rcJson.id) {
+        await sleep(2500);
+        const rpRes = await fetch(`https://graph.threads.net/v1.0/${encodeURIComponent(userId)}/threads_publish`, {
+          method: "POST",
+          body: new URLSearchParams({ creation_id: rcJson.id, access_token: token }),
+        });
+        const rpJson = await rpRes.json();
+        if (rpRes.ok && rpJson.id) replyId = rpJson.id;
+      }
+    } catch (e) {
+      console.warn("   ⚠️ Threads 自動留言失敗（主文已發佈）：", e.message);
+    }
+  }
+
+  return { ok: true, id: pubJson.id, ...(replyId ? { reply_id: replyId } : {}) };
 }
 
 async function waitForIgContainer(containerId, token, maxAttempts = 8) {
@@ -497,6 +536,18 @@ async function publishToInstagram(post, publicImgUrls) {
     });
     const pubJson = await pubRes.json();
     if (!pubRes.ok || pubJson.error || !pubJson.id) {
+      // Meta 偶發回傳 2207051 但實際已成功上線：等待 4 秒反查最新貼文確認避免誤判
+      if (pubJson?.error?.error_subcode === 2207051) {
+        await sleep(4000);
+        const chk = await fetch(
+          `https://graph.facebook.com/v21.0/${encodeURIComponent(igUserId)}/media?fields=id,timestamp,media_type&limit=1&access_token=${encodeURIComponent(token)}`
+        );
+        const chkJson = await chk.json();
+        const latest = chkJson?.data?.[0];
+        if (latest?.timestamp && Date.now() - new Date(latest.timestamp).getTime() < 120_000) {
+          return { ok: true, id: latest.id, carousel: true, image_count: childIds.length, image_urls: sliceUrls, verified_after_2207051: true };
+        }
+      }
       throw new Error(`IG 輪播發佈失敗：${pubJson.error?.message || JSON.stringify(pubJson)}`);
     }
     return { ok: true, id: pubJson.id, carousel: true, image_count: childIds.length, image_urls: sliceUrls };
