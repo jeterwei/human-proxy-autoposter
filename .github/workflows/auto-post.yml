@@ -2,8 +2,8 @@ name: 肉身代理人 — 每日中午12點反業配家電＆3C避雷自動發�
 
 on:
   schedule:
-    # 每日（週一至週日）台灣時間中午 12:00（UTC 04:00）
-    - cron: '0 4 * * *'
+    # 每日（週一至週日）台灣時間中午 12:17（UTC 04:17，避開 GitHub 整點尖峰塞車）
+    - cron: '17 4 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
