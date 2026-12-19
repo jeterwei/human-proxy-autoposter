@@ -225,7 +225,7 @@
       "track": "guide",
       "category_label": "出國行充與快充避雷",
       "title": "跨年出國行充避雷：海關沒收 Wh＋假磁吸陷阱",
-      "status": "pending",
+      "status": "partial",
       "threads_text": "跨年跟過年準備出國的人超多，整理 Dcard / PTT 每週都在發生的 3 個行動電源慘案，打包前先檢查手邊這顆：\n\n1. 過安檢直接被沒收：\n海關根本不看 mAh，只看機身有沒有印清楚「Wh（瓦時）」！沒印 Wh 或字體磨掉的白牌行充，安檢直接丟垃圾桶（且一律手提禁託運）。\n\n2. 買到假磁吸快充：\n很多便宜行充寫「MagSafe 相容」，結果實際鎖在 7.5W 又燙到像暖暖包。要穩跑 15W 真快充，請認明「Qi2 認證」（例：Anker A1664）。\n\n3. 迷信「自帶插頭＋自帶線多合一」：\nDcard 災情超多：內部空間擠散熱差，而且只要線斷掉或插頭鬆了，整顆直接報廢。\n\n最穩出國組合：一顆 65W GaN 快充頭（Anker / Innergie）＋ 一顆純行充（預算夠 Anker Qi2、省錢小米自帶線 10000）。\n\n你出國帶哪顆行充最穩？遇過被海關檢查 Wh 的經驗嗎？👇",
       "threads_reply": "已幫大家篩好機身有清楚 Wh 標示＋台灣 BSMI 認證的行動電源與 65W 快充頭，優缺點與比價入口放這裡 👇\nhttps://humanproxy-tw.netlify.app/?cat=power",
       "facebook_text": "【出國行動電源＆快充頭避雷｜別在機場安檢被直接沒收！】\n\n跨年、過年出國前花 30 秒檢查你的行動電源，避開 Dcard / PTT 最常發生的 3 大慘案：\n1️⃣ 海關只認機身「Wh（瓦時）」標示，沒印或字糊掉極高機率現場沒收\n2️⃣ 便宜磁吸行充常被鎖在 7.5W 又發燙，要真 15W 無線快充請認明「Qi2 認證」\n3️⃣ 多合一（自帶插頭＋線）散熱差且壞一樣就全毀，重度出國建議「65W GaN 充電頭＋純行充」分開帶最耐用！\n\n👉 右滑 4 張圖卡直接看 3 款高口碑裝備的真實缺點與挑選攻略。\n\n🔍 出國行充與快充避雷庫＋酷澎／蝦皮／Yahoo／樂天比價：\n👉 https://humanproxy-tw.netlify.app/?cat=power\n\n#行動電源推薦 #出國必備 #Qi2 #氮化鎵快充 #3C避雷 #肉身代理人",
@@ -301,7 +301,29 @@
           }
         ],
         "s4_cta": "出國行充＆快充避雷庫 ＋ 酷澎／蝦皮／Yahoo 比價"
-      }
+      },
+      "published_at": "2026-12-19T10:00:45.288Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18085333802741880"
+        },
+        "facebook": {
+          "ok": false,
+          "error": "FB 多圖上傳失敗：Error validating access token: Session has expired on Thursday, 17-Dec-26 00:00:00 PST. The current time is Saturday, 19-Dec-26 02:00:45 PST."
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 建立輪播子頁失敗：Error validating access token: Session has expired on Thursday, 17-Dec-26 00:00:00 PST. The current time is Saturday, 19-Dec-26 02:00:45 PST."
+        }
+      },
+      "image_url": "https://i.ibb.co/rfL9tdWY/humanproxy-BG-04-01.jpg",
+      "image_urls": [
+        "https://i.ibb.co/rfL9tdWY/humanproxy-BG-04-01.jpg",
+        "https://i.ibb.co/SX6dhB0n/humanproxy-BG-04-02.jpg",
+        "https://i.ibb.co/Y7DSs4PZ/humanproxy-BG-04-03.jpg",
+        "https://i.ibb.co/rKk4vhQ4/humanproxy-BG-04-04.jpg"
+      ]
     },
     {
       "id": "BG-05",
