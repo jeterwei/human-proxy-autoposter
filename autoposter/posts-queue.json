@@ -330,7 +330,7 @@
       "track": "guide",
       "category_label": "除濕機坪數與退稅攻略",
       "title": "租屋除濕機怎麼算公升數？再領回 1,200 元退稅",
-      "status": "pending",
+      "status": "partial",
       "threads_text": "超多人買除濕機只看價格，買回家才發現「開一整天濕度還是 70%」，或是完全忘記領政府給的 1,200 元退稅！\n\n30 秒教你算準租屋處該買幾公升，絕不買錯：\n\n1. 黃金速算公式：「房間坪數 × 1L」（北部／林口／淡水／靠山再加 2–4L）\n   • 5–7 坪小套房 → 買 6–10L\n   • 8–12 坪大套房／主臥 → 買 10–12L（國際牌 F-Y22EN、日立 RD-22FJ）\n   • 13 坪以上客廳或重濕區 → 直接買 15–20L（預算有限選惠而浦出門開）\n\n2. 一定要檢查「一級能效」退稅：\n   • 6L 以下：退 500 元\n   • 6L 以上未滿 12L：退 900 元\n   • 12L 以上：直接退 1,200 元！\n   （買完 6 個月內線上傳發票跟保卡就能直接匯進你戶頭）\n\n你買除濕機的時候有記得去申請退稅嗎？還是看到這篇才發現忘記領了 😂",
       "threads_reply": "幫大家整理好台灣熱門一級能效除濕機（含公升數、真實噪音負評與酷澎／蝦皮／Yahoo 比價）👇\nhttps://humanproxy-tw.netlify.app/?cat=dehumidifier",
       "facebook_text": "【租屋族除濕機公升數速算公式 ＋ 一級能效最高退稅 1,200 元教學】\n\n除濕機買太小不只除不乾，壓縮機 24 小時全速運轉反而更吵、更耗電！\n右滑 4 張懶人圖卡直接幫你算好：\n✅ 5–7 坪 / 8–12 坪 / 13 坪以上對應公升數對照表\n✅ 一級能效貨物稅退稅 500 / 900 / 1,200 元級距表\n✅ 租屋族最省電、衣服乾最快擺放位置（別貼牆！）\n\n🔍 萬元內除濕機反業配避雷表＋多平台比價：\n👉 https://humanproxy-tw.netlify.app/?cat=dehumidifier\n\n#除濕機 #貨物稅退稅 #省錢攻略 #租屋族必備 #家電避雷 #肉身代理人",
@@ -406,7 +406,30 @@
           }
         ],
         "s4_cta": "一級能效除濕機清單 ＋ 酷澎／蝦皮／Yahoo 比價"
-      }
+      },
+      "published_at": "2026-12-20T10:06:44.686Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "17892890178486360",
+          "reply_id": "17880336672587775"
+        },
+        "facebook": {
+          "ok": false,
+          "error": "FB 多圖上傳失敗：Error validating access token: Session has expired on Thursday, 17-Dec-26 00:00:00 PST. The current time is Sunday, 20-Dec-26 02:06:44 PST."
+        },
+        "instagram": {
+          "ok": false,
+          "error": "IG 建立輪播子頁失敗：Error validating access token: Session has expired on Thursday, 17-Dec-26 00:00:00 PST. The current time is Sunday, 20-Dec-26 02:06:44 PST."
+        }
+      },
+      "image_url": "https://i.ibb.co/wZHd0991/humanproxy-BG-05-01.jpg",
+      "image_urls": [
+        "https://i.ibb.co/wZHd0991/humanproxy-BG-05-01.jpg",
+        "https://i.ibb.co/0yzz1X9p/humanproxy-BG-05-02.jpg",
+        "https://i.ibb.co/nsLpGsfJ/humanproxy-BG-05-03.jpg",
+        "https://i.ibb.co/b51p1MP1/humanproxy-BG-05-04.jpg"
+      ]
     },
     {
       "id": "BG-06",
