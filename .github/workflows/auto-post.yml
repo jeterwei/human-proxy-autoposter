@@ -1,9 +1,12 @@
-name: 肉身代理人 — 每日中午12點反業配家電＆3C避雷自動發文
+name: 肉身代理人 — 每日午晚2檔蝦皮分潤＆反業配自動發文
 
 on:
   schedule:
-    # 每日（週一至週日）台灣時間中午 12:17（UTC 04:17，避開 GitHub 整點尖峰塞車）
+    # 每日 2 檔台灣黃金購物時段（避開 GitHub 整點尖峰）
+    # 1) 台灣時間 12:17（UTC 04:17）午休滑手機高峰
     - cron: '17 4 * * *'
+    # 2) 台灣時間 21:17（UTC 13:17）睡前網購下單高峰
+    - cron: '17 13 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -15,12 +18,13 @@ on:
           - 'true'
           - 'false'
       track:
-        description: '指定軌道（auto = 每日順序發佈下一篇避雷貼文）'
+        description: '指定軌道（auto = 優先發 shopee 衝首單直連，再輪替 guide）'
         required: false
         default: 'auto'
         type: choice
         options:
           - 'auto'
+          - 'shopee'
           - 'guide'
 
 permissions:
@@ -38,7 +42,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: 執行官方 API 自動發文
+      - name: 執行官方 API 自動發文（Threads B1 + FB B1 + IG 輪播）
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}

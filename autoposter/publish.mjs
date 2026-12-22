@@ -57,7 +57,8 @@ const TRACK_ARG = (
   .toLowerCase();
 
 const TRACK_META = {
-  guide: { label: "每日 12:00｜反業配家電＆3C 避雷 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  shopee: { label: "每日 2 檔｜蝦皮衝首單直連分潤 (shopee)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  guide: { label: "每日避雷｜反業配家電＆3C 避雷 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
   b2b: { label: "一三五日｜企業實戰 (b2b)", weekdays: ["一", "三", "五", "日"] },
   news: { label: "週二｜AI 科技前線 (news)", weekdays: ["二"] },
   thu: { label: "週四｜原來 AI 能解這問題 (thu)", weekdays: ["四"] },
@@ -91,6 +92,13 @@ function pickNextPost(queue, requestedTrack = "") {
   if (pending.length === 0) return { post: null, resolvedTrack: "", fallback: false };
 
   const todayInfo = getTaipeiWeekdayInfo();
+  // 最高優先：有真實 s.shopee.tw 直連分潤的「衝首單 (shopee)」軌道優先發佈！
+  const shopeePending = pending.filter((p) => getPostTrack(p) === "shopee");
+  if (shopeePending.length > 0 && (!requestedTrack || requestedTrack === "auto" || requestedTrack === "shopee")) {
+    const hot = shopeePending.find((p) => p.priority === "hot");
+    return { post: hot || shopeePending[0], resolvedTrack: "shopee", fallback: false, todayInfo };
+  }
+
   // 若佇列為單一每日主線（如 buying-guide 的 "guide" 軌），直接依順序每日發佈下一篇！
   const guidePending = pending.filter((p) => getPostTrack(p) === "guide");
   if (guidePending.length > 0 && (!requestedTrack || requestedTrack === "auto" || requestedTrack === "guide")) {
@@ -107,7 +115,7 @@ function pickNextPost(queue, requestedTrack = "") {
   }
 
   // 防開天窗備援：若該軌已發完，自動順延從其他待發軌道補位
-  const fallbackOrder = ["guide", "news", "thu", "sat", "b2b"].filter((t) => t !== desiredTrack);
+  const fallbackOrder = ["shopee", "guide", "news", "thu", "sat", "b2b"].filter((t) => t !== desiredTrack);
   for (const fbTrack of fallbackOrder) {
     const candidate = pending.find((p) => getPostTrack(p) === fbTrack);
     if (candidate) {
@@ -402,6 +410,27 @@ async function waitForIgContainer(containerId, token, maxAttempts = 8) {
   }
 }
 
+async function postFacebookFirstComment(postId, commentText, token) {
+  if (!postId || !commentText || !commentText.trim()) return null;
+  try {
+    await sleep(2500);
+    const res = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(postId)}/comments`, {
+      method: "POST",
+      body: new URLSearchParams({
+        message: commentText.trim(),
+        access_token: token,
+      }),
+    });
+    const json = await res.json();
+    if (res.ok && json.id) return json.id;
+    console.warn("   ⚠️ FB 自動首則留言失敗（主文已發佈）：", json.error?.message || JSON.stringify(json));
+    return null;
+  } catch (e) {
+    console.warn("   ⚠️ FB 自動首則留言例外（主文已發佈）：", e.message);
+    return null;
+  }
+}
+
 async function publishToFacebook(post, publicImgUrls) {
   const pageId = process.env.FB_PAGE_ID;
   const token = process.env.FB_PAGE_ACCESS_TOKEN;
@@ -443,7 +472,8 @@ async function publishToFacebook(post, publicImgUrls) {
     if (!res.ok || json.error || !json.id) {
       throw new Error(`FB 多圖粉專發佈失敗：${json.error?.message || JSON.stringify(json)}`);
     }
-    return { ok: true, id: json.id, with_image: true, image_count: mediaFbids.length };
+    const commentId = await postFacebookFirstComment(json.id, post.facebook_reply, token);
+    return { ok: true, id: json.id, with_image: true, image_count: mediaFbids.length, ...(commentId ? { comment_id: commentId } : {}) };
   }
 
   // 單圖或純文字貼文
@@ -465,7 +495,9 @@ async function publishToFacebook(post, publicImgUrls) {
   if (!res.ok || json.error || !json.id) {
     throw new Error(`FB 粉專發佈失敗：${json.error?.message || JSON.stringify(json)}`);
   }
-  return { ok: true, id: json.id, with_image: useImage, image_count: useImage ? 1 : 0 };
+  const targetPostId = json.post_id || json.id;
+  const commentId = await postFacebookFirstComment(targetPostId, post.facebook_reply, token);
+  return { ok: true, id: targetPostId, with_image: useImage, image_count: useImage ? 1 : 0, ...(commentId ? { comment_id: commentId } : {}) };
 }
 
 async function publishToInstagram(post, publicImgUrls) {
@@ -628,12 +660,30 @@ async function main() {
   console.log(`分類：${target.category_label}｜媒體：${slideSummary}`);
   console.log("==================================================\n");
 
+  // 分潤安全護欄：shopee 衝首單軌道必須帶有真實 s.shopee.tw / shp.ee 分潤連結！
+  const hasDirectShopeeLink = /https:\/\/(?:s\.shopee\.tw|shp\.ee)\//i.test(
+    `${target.shopee_url || ""} ${target.threads_reply || ""} ${target.facebook_reply || ""}`
+  );
+  if (getPostTrack(target) === "shopee" && !hasDirectShopeeLink && !args.includes("--allow-no-aff")) {
+    console.error(`❌ 分潤護欄攔截：[${target.id}] 為 shopee 衝首單軌道，但找不到任何 s.shopee.tw / shp.ee 分潤連結！請補上連結後再發佈。`);
+    process.exit(1);
+  }
+
   if (FLAG_DRY) {
-    console.log("----- [Threads 版本預覽（純文字）] -----");
+    console.log("----- [Threads 主文預覽（純文字・零網址防限流）] -----");
     console.log(target.threads_text);
-    console.log(`\n----- [Facebook / Instagram 版本預覽（${slideSummary}）] -----`);
+    if (target.threads_reply) {
+      console.log("\n----- [Threads B1 自動首則留言（直放 s.shopee.tw 種 7 天 Cookie）] -----");
+      console.log(target.threads_reply);
+    }
+    console.log(`\n----- [Facebook / Instagram 主文預覽（${slideSummary}）] -----`);
     console.log(target.facebook_text);
+    if (target.facebook_reply) {
+      console.log("\n----- [Facebook B1 自動首則留言（直放 s.shopee.tw）] -----");
+      console.log(target.facebook_reply);
+    }
     console.log("\n--------------------------------------------------");
+    console.log(`分潤連結檢查：${hasDirectShopeeLink ? "✅ B1 留言已含 s.shopee.tw 直連分潤！" : "ℹ️ 本篇導流至選品庫"}`);
     console.log(`設定狀態：Threads=${Boolean(process.env.THREADS_ACCESS_TOKEN)} | FB=${Boolean(process.env.FB_PAGE_ACCESS_TOKEN)} | IG=${Boolean(process.env.IG_USER_ID)} | 圖床=${Boolean(process.env.IMGBB_API_KEY || process.env.PUBLIC_IMAGE_BASE_URL)}`);
     console.log("✅ 演練完成（未發送任何貼文、未修改佇列狀態）。");
     return;

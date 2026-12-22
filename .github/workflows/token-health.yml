@@ -1,0 +1,39 @@
+name: 肉身代理人 — 雙週 Token 與蝦皮分潤連結健康巡檢
+
+on:
+  schedule:
+    # 每月 1 號與 15 號 台灣時間上午 11:00（UTC 03:00）自動巡檢
+    - cron: '0 3 1,15 * *'
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得專案
+        uses: actions/checkout@v4
+
+      - name: 設定 Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 檢查 Threads / FB / IG Token 有效性（任一過期立即失敗通知）
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+        run: |
+          output=$(node autoposter/publish.mjs --check-tokens 2>&1)
+          echo "$output"
+          if echo "$output" | grep -q "❌"; then
+            echo "::error::偵測到社群 API Token 失效或過期，請盡速更新 GitHub Secrets！"
+            exit 1
+          fi
+
+      - name: 檢查 s.shopee.tw 蝦皮分潤短連結存活狀態
+        run: node autoposter/check-links.mjs
