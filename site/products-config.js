@@ -395,11 +395,11 @@ window.BUYING_GUIDE_CONFIG = {
         "蠟燭表面照久了精油揮發完會變淡，記得每隔幾次倒掉上層約 1 公分蠟液。",
         "燈泡屬高溫鹵素燈，開啟時不要手摸燈罩，也要注意放高於幼童或寵物碰不到的位置。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E6%97%A5%E7%B3%BB%20%E5%8E%9F%E6%9C%A8%20%E8%9E%8D%E8%A0%9F%E7%87%88%20%E5%AE%9A%E6%99%82",
+      "shopeeUrl": "https://s.shopee.tw/2gDgwpkyqx",
       "coupangUrl": "https://www.tw.coupang.com/search?q=%E8%9E%8D%E8%A0%9F%E7%87%88",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E8%9E%8D%E8%A0%9F%E7%87%88",
       "rakutenUrl": "https://www.rakuten.com.tw/search/%E8%9E%8D%E8%A0%9F%E7%87%88/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -427,11 +427,11 @@ window.BUYING_GUIDE_CONFIG = {
         "離開出風口 1 公尺就完全無感，想暖整間大臥室一定會失望。",
         "無防水設計，千萬不要扛進潮濕浴室使用。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E5%B0%8F%E7%B1%B3%20%E6%A1%8C%E9%9D%A2%E6%9A%96%E9%A2%A8%E6%A9%9F",
+      "shopeeUrl": "https://s.shopee.tw/2qX79EUisq",
       "coupangUrl": "https://www.tw.coupang.com/search?q=%E5%B0%8F%E7%B1%B3%20%E6%A1%8C%E9%9D%A2%E6%9A%96%E9%A2%A8%E6%A9%9F",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E5%B0%8F%E7%B1%B3%20%E6%A1%8C%E9%9D%A2%E6%9A%96%E9%A2%A8%E6%A9%9F",
       "rakutenUrl": "https://www.rakuten.com.tw/search/%E5%B0%8F%E7%B1%B3%20%E6%A1%8C%E9%9D%A2%E6%9A%96%E9%A2%A8%E6%A9%9F/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -459,11 +459,11 @@ window.BUYING_GUIDE_CONFIG = {
         "重度粗硬自然捲想拉到超直貼，還是傳統插電離子夾效果才夠力。",
         "內建鋰電池若要帶出國，務必確認該型號電池是否可拆卸或符合航空公司規定！"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E7%84%A1%E7%B7%9A%20%E8%B2%A0%E9%9B%A2%E5%AD%90%20%E7%9B%B4%E9%AB%AE%E6%A2%B3",
+      "shopeeUrl": "https://s.shopee.tw/9fNRHkA79F",
       "coupangUrl": "https://www.tw.coupang.com/search?q=%E7%84%A1%E7%B7%9A%20%E7%9B%B4%E9%AB%AE%E6%A2%B3",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E7%84%A1%E7%B7%9A%20%E7%9B%B4%E9%AB%AE%E6%A2%B3",
       "rakutenUrl": "https://www.rakuten.com.tw/search/%E7%84%A1%E7%B7%9A%20%E7%9B%B4%E9%AB%AE%E6%A2%B3/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -491,11 +491,11 @@ window.BUYING_GUIDE_CONFIG = {
         "高速馬達高頻音偏尖銳，對高頻音敏感者半夜吹髮需適應。",
         "僅台灣 110V 電壓，去韓國或歐洲 220V 插電會直接燒毀。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=Laifen%20%E5%BE%A0%E8%8A%AC%20%E5%90%B9%E9%A2%A8%E6%A9%9F",
+      "shopeeUrl": "https://s.shopee.tw/AAJhsjnhN9",
       "coupangUrl": "https://www.tw.coupang.com/search?q=Laifen%20%E5%BE%A0%E8%8A%AC%20%E5%90%B9%E9%A2%A8%E6%A9%9F",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Laifen%20%E5%BE%A0%E8%8A%AC%20%E5%90%B9%E9%A2%A8%E6%A9%9F",
       "rakutenUrl": "https://www.rakuten.com.tw/search/Laifen%20%E5%BE%A0%E8%8A%AC%20%E5%90%B9%E9%A2%A8%E6%A9%9F/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -523,11 +523,11 @@ window.BUYING_GUIDE_CONFIG = {
         "重度染燙受損髮若追求極致水潤光澤，還是 Panasonic 水離子更有感。",
         "I 字外型不可折疊，習慣塞極小化妝包的人需留意長度。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=TESCOM%20TD760TW",
+      "shopeeUrl": "https://s.shopee.tw/8VBTthL4Ld",
       "coupangUrl": "https://www.tw.coupang.com/search?q=TESCOM%20TD760TW",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=TESCOM%20TD760TW",
       "rakutenUrl": "https://www.rakuten.com.tw/search/TESCOM%20TD760TW/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -555,11 +555,11 @@ window.BUYING_GUIDE_CONFIG = {
         "單價近萬元，短髮或本身髮質健康只求快乾的人買這台太浪費。",
         "無全球雙電壓，不建議帶去 220V 國家使用。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=Panasonic%20EH-NA0J",
+      "shopeeUrl": "https://s.shopee.tw/9ARAgzgHZ2",
       "coupangUrl": "https://www.tw.coupang.com/search?q=Panasonic%20EH-NA0J",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Panasonic%20EH-NA0J",
       "rakutenUrl": "https://www.rakuten.com.tw/search/Panasonic%20EH-NA0J/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -587,11 +587,11 @@ window.BUYING_GUIDE_CONFIG = {
         "陶瓷塗層切忌用菜瓜布硬刷或裝金屬吸管猛敲，容易刮傷塗層。",
         "重量會比輕量塑膠手搖杯沉一些，極致輕量派請先看克數。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E9%99%B6%E7%93%B7%E5%A1%97%E5%B1%A4%20%E9%9A%A8%E8%A1%8C%E5%92%96%E5%95%A1%E6%9D%AF%20%E4%BF%9D%E6%BA%AB%E6%9D%AF",
+      "shopeeUrl": "https://s.shopee.tw/7VIwhjJrFw",
       "coupangUrl": "https://www.tw.coupang.com/search?q=%E9%99%B6%E7%93%B7%E5%92%96%E5%95%A1%E6%9D%AF",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E9%99%B6%E7%93%B7%E5%92%96%E5%95%A1%E6%9D%AF",
       "rakutenUrl": "https://www.rakuten.com.tw/search/%E9%99%B6%E7%93%B7%E5%92%96%E5%95%A1%E6%9D%AF/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -619,11 +619,11 @@ window.BUYING_GUIDE_CONFIG = {
         "沒有 MagSafe 磁吸手機殼的人記得搭配引磁環，直接吸一般厚殼會滑掉。",
         "無線充電前需先取下支架，懶得拆裝的人要考量習慣。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E7%A3%81%E5%90%B8%20%E6%8A%98%E7%96%8A%20%E6%89%8B%E6%A9%9F%E6%94%AF%E6%9E%B6%20MagSafe",
+      "shopeeUrl": "https://s.shopee.tw/40j4XLQoYV",
       "coupangUrl": "https://www.tw.coupang.com/search?q=MagSafe%20%E6%89%8B%E6%A9%9F%E6%94%AF%E6%9E%B6",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=MagSafe%20%E6%89%8B%E6%A9%9F%E6%94%AF%E6%9E%B6",
       "rakutenUrl": "https://www.rakuten.com.tw/search/MagSafe%20%E6%89%8B%E6%A9%9F%E6%94%AF%E6%9E%B6/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -651,11 +651,11 @@ window.BUYING_GUIDE_CONFIG = {
         "兩千多元買 10000mAh 品牌溢價偏高，省錢族看下面小米省一半以上。",
         "務必認明台灣代理正貨與 BSMI，勿買來路不明水貨。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=Anker%20A1664%20Qi2",
+      "shopeeUrl": "https://s.shopee.tw/2gDgx4M14r",
       "coupangUrl": "https://www.tw.coupang.com/search?q=Anker%20A1664",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Anker%20A1664",
       "rakutenUrl": "https://www.rakuten.com.tw/search/Anker%20A1664/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -683,11 +683,11 @@ window.BUYING_GUIDE_CONFIG = {
         "用料紮實在同容量裡略重，放極小廢包會有明顯墜手感。",
         "高瓦數私有協議 iPhone 吃不滿，iPhone 用戶買標準版就很夠用。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=%E5%B0%8F%E7%B1%B3%20%E8%87%AA%E5%B8%B6%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%2010000",
+      "shopeeUrl": "https://s.shopee.tw/6AnZ7WIsIv",
       "coupangUrl": "https://www.tw.coupang.com/search?q=%E5%B0%8F%E7%B1%B3%20%E8%87%AA%E5%B8%B6%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E5%B0%8F%E7%B1%B3%20%E8%87%AA%E5%B8%B6%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90",
       "rakutenUrl": "https://www.rakuten.com.tw/search/%E5%B0%8F%E7%B1%B3%20%E8%87%AA%E5%B8%B6%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     },
     {
@@ -715,11 +715,11 @@ window.BUYING_GUIDE_CONFIG = {
         "插入第 2 條線瞬間會斷開 1 秒重分配瓦數，屬多孔動態配電正常現象。",
         "這是純充電頭無內建電池，離插座使用仍需另外帶純行充。"
       ],
-      "shopeeUrl": "https://shopee.tw/search?keyword=Anker%2067W%20A2674%20GaN",
+      "shopeeUrl": "https://s.shopee.tw/6AnZ7aGMhY",
       "coupangUrl": "https://www.tw.coupang.com/search?q=Innergie%2065W%20GaN",
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Innergie%2065W%20GaN",
       "rakutenUrl": "https://www.rakuten.com.tw/search/Innergie%2065W%20GaN/",
-      "isShopeeAff": false,
+      "isShopeeAff": true,
       "isAffiliatesOneAuto": true
     }
   ]
