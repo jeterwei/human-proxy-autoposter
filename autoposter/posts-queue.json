@@ -121,7 +121,7 @@
       "priority": "hot",
       "category_label": "脆爆百元實話小物｜蝦皮實話拆雷",
       "title": "金色麥克風造型蓮蓬頭（洗澡開演唱會）（NT$ 299 – 499）實話避雷",
-      "status": "pending",
+      "status": "published",
       "shopee_url": "https://s.shopee.tw/9pgoBS3cVj",
       "threads_text": "最近逛蝦皮又挖到一個討論度超高的好物：金色麥克風造型蓮蓬頭（洗澡開演唱會）（大概 NT$ 299 – 499）\n\n先照慣例講大實話，不吹不捧：\n✓ 為什麼值得看：通用4分接口真的裝得上去洗，有病但實用\n✕ 先講真實缺點／勸退點：水壓中規中矩，不適合嚴肅主管長輩局\n\n我挑東西的原則很簡單：不收業配、先看缺點能不能接受，能接受再趁有折扣或免運入手才不會買回來積灰塵。\n\n有人買過這款嗎？用起來覺得推還是雷？留言實話分享一下 👇\n（我整理的賣場連結放 B1 留言區，需要的自己拿）",
       "threads_reply": "🛒 金色麥克風造型蓮蓬頭（洗澡開演唱會） 蝦皮直達賣場（先領券再比價）：\nhttps://s.shopee.tw/9pgoBS3cVj\n\n📌 想看更多《語安私藏好物誌》清單：https://humanproxy-tw.netlify.app/?cat=daily&pid=pick-mic-showerhead",
@@ -201,7 +201,40 @@
           }
         ],
         "s4_cta": "金色麥克風造型蓮蓬頭（洗澡開演唱會）｜點主頁或留言直達蝦皮比價"
-      }
+      },
+      "published_at": "2026-12-23T11:31:27.418Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18119217568861245",
+          "reply_id": "18109008386381735"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122115444507564393",
+          "with_image": true,
+          "image_count": 4
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18134486363313704",
+          "carousel": true,
+          "image_count": 4,
+          "image_urls": [
+            "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
+            "https://i.ibb.co/JFMnWwgp/humanproxy-SH-02-02.jpg",
+            "https://i.ibb.co/FrSpVh0/humanproxy-SH-02-03.jpg",
+            "https://i.ibb.co/rfRYsBBL/humanproxy-SH-02-04.jpg"
+          ]
+        }
+      },
+      "image_url": "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
+      "image_urls": [
+        "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
+        "https://i.ibb.co/JFMnWwgp/humanproxy-SH-02-02.jpg",
+        "https://i.ibb.co/FrSpVh0/humanproxy-SH-02-03.jpg",
+        "https://i.ibb.co/rfRYsBBL/humanproxy-SH-02-04.jpg"
+      ]
     },
     {
       "id": "SH-01",
