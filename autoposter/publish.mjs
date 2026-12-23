@@ -57,8 +57,9 @@ const TRACK_ARG = (
   .toLowerCase();
 
 const TRACK_META = {
-  shopee: { label: "每日 2 檔｜蝦皮衝首單直連分潤 (shopee)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
-  guide: { label: "每日避雷｜反業配家電＆3C 避雷 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  life: { label: "40% 活人生活日常｜跑咖獨居共鳴不帶貨 (life)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  shopee: { label: "40% 單品實話選物｜蝦皮直連分潤 (shopee)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  guide: { label: "20% 主題避雷懶人包｜官網雙平台比價 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
   b2b: { label: "一三五日｜企業實戰 (b2b)", weekdays: ["一", "三", "五", "日"] },
   news: { label: "週二｜AI 科技前線 (news)", weekdays: ["二"] },
   thu: { label: "週四｜原來 AI 能解這問題 (thu)", weekdays: ["四"] },
@@ -92,37 +93,37 @@ function pickNextPost(queue, requestedTrack = "") {
   if (pending.length === 0) return { post: null, resolvedTrack: "", fallback: false };
 
   const todayInfo = getTaipeiWeekdayInfo();
-  // 最高優先：有真實 s.shopee.tw 直連分潤的「衝首單 (shopee)」軌道優先發佈！
-  const shopeePending = pending.filter((p) => getPostTrack(p) === "shopee");
-  if (shopeePending.length > 0 && (!requestedTrack || requestedTrack === "auto" || requestedTrack === "shopee")) {
-    const hot = shopeePending.find((p) => p.priority === "hot");
-    return { post: hot || shopeePending[0], resolvedTrack: "shopee", fallback: false, todayInfo };
+
+  // 若明確指定軌道（非 auto），優先從該軌道挑選
+  if (requestedTrack && requestedTrack !== "auto") {
+    const sameTrack = pending.filter((p) => getPostTrack(p) === requestedTrack);
+    if (sameTrack.length > 0) {
+      const hot = sameTrack.find((p) => p.priority === "hot");
+      return { post: hot || sameTrack[0], resolvedTrack: requestedTrack, fallback: false, todayInfo };
+    }
   }
 
-  // 若佇列為單一每日主線（如 buying-guide 的 "guide" 軌），直接依順序每日發佈下一篇！
-  const guidePending = pending.filter((p) => getPostTrack(p) === "guide");
-  if (guidePending.length > 0 && (!requestedTrack || requestedTrack === "auto" || requestedTrack === "guide")) {
-    return { post: guidePending[0], resolvedTrack: "guide", fallback: false, todayInfo };
+  // 語安 Anni 三軌活人輪替（40% life / 40% shopee / 20% guide）：
+  // 依已發佈篇數輪序 [life, shopee, life, shopee, guide]，避免連發硬廣像機器人
+  const cycle = ["life", "shopee", "life", "shopee", "guide"];
+  const doneCount = queue.posts.filter((p) => p.status === "published" || p.status === "partial").length;
+  const targetTrack = cycle[doneCount % cycle.length];
+
+  const targetList = pending.filter((p) => getPostTrack(p) === targetTrack);
+  if (targetList.length > 0) {
+    const hot = targetList.find((p) => p.priority === "hot");
+    return { post: hot || targetList[0], resolvedTrack: targetTrack, fallback: false, todayInfo };
   }
 
-  const desiredTrack = requestedTrack && requestedTrack !== "auto" ? requestedTrack : todayInfo.track;
-
-  // 優先在目標軌道中挑選：若有 priority="hot"（例：當週即時新聞）優先發佈
-  const sameTrack = pending.filter((p) => getPostTrack(p) === desiredTrack);
-  if (sameTrack.length > 0) {
-    const hot = sameTrack.find((p) => p.priority === "hot");
-    return { post: hot || sameTrack[0], resolvedTrack: desiredTrack, fallback: false, todayInfo };
-  }
-
-  // 防開天窗備援：若該軌已發完，自動順延從其他待發軌道補位
-  const fallbackOrder = ["shopee", "guide", "news", "thu", "sat", "b2b"].filter((t) => t !== desiredTrack);
+  // 防開天窗備援：若當輪軌道已無待發，自動順延從其他待發軌道補位
+  const fallbackOrder = ["life", "shopee", "guide", "news", "thu", "sat", "b2b"].filter((t) => t !== targetTrack);
   for (const fbTrack of fallbackOrder) {
     const candidate = pending.find((p) => getPostTrack(p) === fbTrack);
     if (candidate) {
-      return { post: candidate, resolvedTrack: fbTrack, desiredTrack, fallback: true, todayInfo };
+      return { post: candidate, resolvedTrack: fbTrack, desiredTrack: targetTrack, fallback: true, todayInfo };
     }
   }
-  return { post: pending[0], resolvedTrack: getPostTrack(pending[0]), desiredTrack, fallback: true, todayInfo };
+  return { post: pending[0], resolvedTrack: getPostTrack(pending[0]), desiredTrack: targetTrack, fallback: true, todayInfo };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

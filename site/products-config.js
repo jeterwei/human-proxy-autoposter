@@ -8,8 +8,8 @@ window.BUYING_GUIDE_CONFIG = {
     "subtitle": "Anni’s Edit · 語安私藏好物誌",
     "handle": "@humanproxy.tw",
     "websiteUrl": "https://humanproxy-tw.netlify.app",
-    "updatedAt": "2026-12-23",
-    "liveNote": "☕️ 本週私藏更新：精選 500–1,000 元香氛送禮、獨居氛圍小物與跑咖輕旅行 3C，蝦皮現貨＋酷澎隔日到都整理好了！",
+    "updatedAt": "2026-12-24",
+    "liveNote": "☕️ 本週私藏更新：跨年／春節出國必帶雙電壓行熱杯、跑咖輕旅行 3C 與冬季獨居暖心小物，蝦皮現貨＋酷澎隔日到都整理好了！",
     "social": {
       "threads": "https://www.threads.com/@humanproxy.tw",
       "instagram": "https://www.instagram.com/humanproxy.tw",
@@ -21,7 +21,7 @@ window.BUYING_GUIDE_CONFIG = {
     "ga4MeasurementId": "G-149C17JB2L",
     "clarityProjectId": ""
   },
-  "defaultCategory": "daily",
+  "defaultCategory": "all",
   "categories": [
     {
       "id": "daily",
@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (19)",
+      "label": "全部選物 (20)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "thomson-heating-cup",
+      "category": "travel",
+      "categoryLabel": "跑咖輕旅行 3C",
+      "emoji": "☕",
+      "tint": "travel",
+      "brand": "THOMSON（台隆手創館公司貨）",
+      "model": "雙電壓智能即時行熱杯 600mL（TM-SAK65C 厚奶茶）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 1,590",
+      "verdictBadge": "出國不怕飯店快煮壺必備",
+      "oneLiner": "100–240V 全球雙電壓＋6 段 LED 溫控，厚奶茶色超美！實話小缺點：用行充 Type-C 煮滾偏慢，要 10 分鐘快煮還是建議接插頭。",
+      "specs": [
+        "100-240V 雙電壓",
+        "6 段溫控數顯",
+        "SUS316 600mL"
+      ],
+      "bestFor": [
+        "跨年／春節準備出國，不敢用飯店公用快煮壺、又想半夜泡茶泡麵喝溫水的人。",
+        "冬天在辦公室或租屋處想隨時精準控溫（45°C–100°C）喝熱飲。"
+      ],
+      "avoidIf": [
+        "Type-C 接行動電源加熱到 100°C 偏慢（較適合保溫或加熱到 45–55°C），快煮請插 AC 電。",
+        "空杯重約 540g，比一般純保溫杯稍有份量，在意極致輕量的人先評估。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/9V42a2iqdA",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=THOMSON%20TM-SAK65C",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=THOMSON%20TM-SAK65C",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/THOMSON%20TM-SAK65C/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-thomson-cup.jpg"
+    },
     {
       "id": "pick-usb-warmer",
       "category": "daily",
@@ -240,7 +273,8 @@ window.BUYING_GUIDE_CONFIG = {
       "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=COCODOR%20%E6%93%B4%E9%A6%99",
       "rakutenUrl": "https://www.rakuten.com.tw/search/COCODOR%20%E6%93%B4%E9%A6%99/",
       "isShopeeAff": true,
-      "isAffiliatesOneAuto": true
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-cocodor.jpg"
     },
     {
       "id": "gift-handcream-candle",

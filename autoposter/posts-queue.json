@@ -1,7 +1,69 @@
 {
   "brand": "語安 Anni · 私藏好物誌",
-  "schedule_note": "每日 12:00 台灣時間自動發佈 1 篇反業配家電＆3C 避雷貼文（Threads 純文字＋自動留言補選品庫連結｜FB＋IG 4 張高收藏對照圖卡）",
+  "schedule_note": "語安 Anni 三軌活人輪替（40% 活人生活 life ＋ 40% 單品選物 shopee ＋ 20% 避雷懶人包 guide），每日 12:17 / 21:17 兩檔自動發佈",
   "posts": [
+    {
+      "id": "LIFE-01",
+      "track": "life",
+      "priority": "normal",
+      "category_label": "語安日常｜跑咖小記",
+      "title": "冬天跑咖最怕坐到沒插座又吹冷風的位置",
+      "status": "pending",
+      "threads_text": "冬天下午找一間有自然光、安靜又不限時的咖啡廳工作，真的是獨居社畜最便宜的充電方式 ☕️\n\n不過每次點冰拿鐵還是熱拿鐵都會猶豫超久——外面 14 度但室內開暖氣又想喝冰的，有人跟我一樣冬天還是照喝冰美式或冰拿鐵嗎？😂",
+      "threads_reply": "",
+      "facebook_text": "冬天下午找一間有暖陽、安靜又有插座的咖啡廳待著，真的是最便宜的充電方式 ☕️\n\n好奇大家寒流來的時候，進咖啡廳還是會點冰拿鐵，還是乖乖改點熱飲？\n\n#語安日常 #跑咖日常 #台北咖啡廳 #獨居生活",
+      "facebook_reply": ""
+    },
+    {
+      "id": "SH-05",
+      "pick_id": "thomson-heating-cup",
+      "track": "shopee",
+      "priority": "hot",
+      "category_label": "出國＆冬季剛需｜語安實話選物",
+      "title": "THOMSON 雙電壓智能即時行熱杯 600mL（厚奶茶色）實話筆記",
+      "status": "pending",
+      "shopee_url": "https://s.shopee.tw/9V42a2iqdA",
+      "threads_text": "跨年跟過年準備出國的人，問一個靈魂問題：你敢用飯店房間裡的公用快煮壺嗎？😂\n\n我自己真的有點心理障礙，所以出國後來都改帶這支厚奶茶色的 THOMSON 雙電壓行熱杯（600mL，台隆手創館公司貨 NT$1,590）。\n\n先講優點也講實話小缺點：\n✓ 100–240V 全球雙電壓，日韓歐都能插，6 段 LED 溫控（45°C–100°C）\n✓ 支援插電跟 Type-C 行動電源雙供電，內膽是 SUS316\n✕ 實話提醒：用行動電源煮到 100°C 偏慢（比較適合保溫或加熱到 45–55°C），要 10 分鐘快煮還是直接插插座最穩！另外空杯 540g 會比一般保溫杯稍重一點。\n\n大家出國都自己帶折疊壺／行熱杯，還是直接去超商買瓶裝水？👇\n（台隆手創館蝦皮現貨跟比價連結我放 B1 留言，需要的自取 ☕️）",
+      "threads_reply": "🛒 THOMSON 雙電壓智能行熱杯 600mL（台隆手創館官方旗艦店）：\nhttps://s.shopee.tw/9V42a2iqdA\n\n📌 完整《語安私藏好物誌》（含酷澎／Yahoo 比價）：\nhttps://humanproxy-tw.netlify.app/?cat=travel&pid=thomson-heating-cup",
+      "facebook_text": "【語安私藏實話筆記｜出國不敢用飯店快煮壺？我都自帶這支厚奶茶行熱杯 ☕️】\n\n跨年、春節準備飛日韓的旅人先存起來！這支法國 THOMSON 雙電壓智能行熱杯（600mL）顏值跟實用度都在線：\n✅ 100–240V 全球雙電壓＋6 段 LED 精準溫控（45°C–100°C）\n✅ SUS316 醫療級不鏽鋼內膽，支援插電＋Type-C 行動電源\n⚠️ 語安實話小缺點：用行充煮滾偏慢，比較適合保溫微熱，快煮建議插電；本體 540g 比一般保溫杯略重。\n\n🛒 台隆手創館官方現貨與酷澎比價入口我統一放在「第一則留言」👇\n\n#語安私藏好物誌 #語安Anni #出國必備 #行熱杯 #實話選物",
+      "facebook_reply": "🛒 THOMSON 雙電壓智能行熱杯 600mL（台隆手創館蝦皮官方現貨）：\nhttps://s.shopee.tw/9V42a2iqdA\n\n🔍 完整《語安私藏好物誌》（含酷澎／Yahoo／樂天比價）：\nhttps://humanproxy-tw.netlify.app/?cat=travel&pid=thomson-heating-cup"
+    },
+    {
+      "id": "LIFE-02",
+      "track": "life",
+      "priority": "normal",
+      "category_label": "語安日常｜獨居生活",
+      "title": "獨居冬天最幸福的瞬間，其實不用花大錢",
+      "status": "pending",
+      "threads_text": "自己住久了發現，讓小套房變舒服的從來不是貴鬆鬆的大傢俱，而是下班回家把白燈關掉、只開一盞暖黃小燈，再泡一杯熱茶的那五分鐘 🕯️\n\n大家冬天回家第一件事都是先開暖氣、先洗澡，還是先躺床滑手機半小時？（我先自首，我常常穿著外套滑到忘記去洗澡 😂）",
+      "threads_reply": "",
+      "facebook_text": "自己住久了發現，讓租屋處變舒服的從來不是昂貴傢俱，而是下班把刺眼白燈關掉、留一盞暖黃光配一杯熱茶的五分鐘 🕯️\n\n大家冬天回到家第一件事都是做什麼？\n\n#語安日常 #獨居女孩 #租屋生活 #生活儀式感",
+      "facebook_reply": ""
+    },
+    {
+      "id": "LIFE-03",
+      "track": "life",
+      "priority": "normal",
+      "category_label": "語安日常｜輕旅行碎念",
+      "title": "每次出國收行李都發誓要極簡，最後還是塞滿",
+      "status": "pending",
+      "threads_text": "每次出國前三天都跟自己說「這次要走極簡路線，衣服帶三套就好」，結果出發前一晚打開行李箱：\n吹風機、快充頭、行動電源、護手霜、折疊傘、備用袋⋯⋯還沒塞衣服就先佔掉一半空間 ✈️\n\n好奇大家出國行李箱裡，有沒有一樣「別人覺得多餘，但你不帶就超沒安全感」的東西？",
+      "threads_reply": "",
+      "facebook_text": "每次出國前都發誓要極簡打包，結果出發前一晚還沒放衣服，各種 3C 跟隨身小物就先把行李箱塞滿一半 ✈️\n\n大家出國一定會帶、沒帶會焦慮的必備小物是什麼？留言聊聊！\n\n#語安日常 #出國打包 #輕旅行 #旅遊日常",
+      "facebook_reply": ""
+    },
+    {
+      "id": "LIFE-04",
+      "track": "life",
+      "priority": "normal",
+      "category_label": "語安日常｜網購習慣",
+      "title": "網購前一定先點「一顆星負評」的人舉手",
+      "status": "pending",
+      "threads_text": "我網購有個怪癖：不管商品頁拍得多美、五顆星有多少則，我第一個點的永遠是「一顆星跟兩顆星評價」👀\n\n因為五顆星常常是『出貨很快還沒用』，真正會不會後悔買，全部都藏在一顆星的災情裡——如果連負評的缺點我都能接受，那買回來幾乎就不會踩雷了。\n\n有人跟我一樣逛網拍都先看負評的嗎？🙋‍♀️",
+      "threads_reply": "",
+      "facebook_text": "不知道大家網購會不會這樣：看到很生火的東西，第一個點的不是商品介紹，而是先切到「一顆星跟兩顆星負評」👀\n\n只要那些真實缺點自己能接受，買回來就很少踩雷！你買東西前最看重什麼指標？\n\n#語安日常 #網購心得 #不踩雷 #生活小習慣",
+      "facebook_reply": ""
+    },
     {
       "id": "SH-03",
       "pick_id": "pick-usb-warmer",
@@ -121,7 +183,7 @@
       "priority": "hot",
       "category_label": "脆爆百元實話小物｜蝦皮實話拆雷",
       "title": "金色麥克風造型蓮蓬頭（洗澡開演唱會）（NT$ 299 – 499）實話避雷",
-      "status": "published",
+      "status": "pending",
       "shopee_url": "https://s.shopee.tw/9pgoBS3cVj",
       "threads_text": "最近逛蝦皮又挖到一個討論度超高的好物：金色麥克風造型蓮蓬頭（洗澡開演唱會）（大概 NT$ 299 – 499）\n\n先照慣例講大實話，不吹不捧：\n✓ 為什麼值得看：通用4分接口真的裝得上去洗，有病但實用\n✕ 先講真實缺點／勸退點：水壓中規中矩，不適合嚴肅主管長輩局\n\n我挑東西的原則很簡單：不收業配、先看缺點能不能接受，能接受再趁有折扣或免運入手才不會買回來積灰塵。\n\n有人買過這款嗎？用起來覺得推還是雷？留言實話分享一下 👇\n（我整理的賣場連結放 B1 留言區，需要的自己拿）",
       "threads_reply": "🛒 金色麥克風造型蓮蓬頭（洗澡開演唱會） 蝦皮直達賣場（先領券再比價）：\nhttps://s.shopee.tw/9pgoBS3cVj\n\n📌 想看更多《語安私藏好物誌》清單：https://humanproxy-tw.netlify.app/?cat=daily&pid=pick-mic-showerhead",
@@ -201,40 +263,7 @@
           }
         ],
         "s4_cta": "金色麥克風造型蓮蓬頭（洗澡開演唱會）｜點主頁或留言直達蝦皮比價"
-      },
-      "published_at": "2026-12-23T11:31:27.418Z",
-      "results": {
-        "threads": {
-          "ok": true,
-          "id": "18119217568861245",
-          "reply_id": "18109008386381735"
-        },
-        "facebook": {
-          "ok": true,
-          "id": "1475821682283606_122115444507564393",
-          "with_image": true,
-          "image_count": 4
-        },
-        "instagram": {
-          "ok": true,
-          "id": "18134486363313704",
-          "carousel": true,
-          "image_count": 4,
-          "image_urls": [
-            "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
-            "https://i.ibb.co/JFMnWwgp/humanproxy-SH-02-02.jpg",
-            "https://i.ibb.co/FrSpVh0/humanproxy-SH-02-03.jpg",
-            "https://i.ibb.co/rfRYsBBL/humanproxy-SH-02-04.jpg"
-          ]
-        }
-      },
-      "image_url": "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
-      "image_urls": [
-        "https://i.ibb.co/zWDrq27V/humanproxy-SH-02-01.jpg",
-        "https://i.ibb.co/JFMnWwgp/humanproxy-SH-02-02.jpg",
-        "https://i.ibb.co/FrSpVh0/humanproxy-SH-02-03.jpg",
-        "https://i.ibb.co/rfRYsBBL/humanproxy-SH-02-04.jpg"
-      ]
+      }
     },
     {
       "id": "SH-01",
