@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (20)",
+      "label": "全部選物 (21)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "celefit-peach-toneup",
+      "category": "beauty",
+      "categoryLabel": "女生美髮保養",
+      "emoji": "🍑",
+      "tint": "beauty",
+      "brand": "CELEFIT（美妝搬運工現貨）",
+      "model": "韓國蜜桃膚提亮素顏霜（30g / 70g 油肌救星）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 369 – 569",
+      "verdictBadge": "10 萬+ 已售 · 早八偽素顏",
+      "oneLiner": "油肌與混合肌大蜜糖！清爽不黏膩、洗面乳就能洗掉，3 秒自然提亮；實話小缺點：無防曬係數，乾肌要做好保濕、深膚色記得少量薄擦。",
+      "specs": [
+        "油肌控油提亮",
+        "免卸妝好洗",
+        "5.0★ 5.4萬評"
+      ],
+      "bestFor": [
+        "油肌／混合肌早上趕通勤不想畫全妝，想 3 秒提亮暗沉、柔焦毛孔的人。",
+        "想找 400 元內高 CP、洗面乳就能輕鬆洗掉的日常偽素顏打底。"
+      ],
+      "avoidIf": [
+        "本款無防曬係數（SPF），白天出門務必另外擦防曬。",
+        "乾肌沒做好保濕容易卡粉起屑；健康或深膚色請少量薄擦以免偏白。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/1BOvKA5x7h",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=Celefit%20%E7%B4%A0%E9%A1%8F%E9%9C%9C",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Celefit%20%E7%B4%A0%E9%A1%8F%E9%9C%9C",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/Celefit%20%E7%B4%A0%E9%A1%8F%E9%9C%9C/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-celefit-cream.jpg"
+    },
     {
       "id": "thomson-heating-cup",
       "category": "travel",
