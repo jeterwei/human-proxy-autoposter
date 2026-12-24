@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (21)",
+      "label": "全部選物 (22)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "ceramic-tumbler-735",
+      "category": "daily",
+      "categoryLabel": "私藏百元小物",
+      "emoji": "🧋",
+      "tint": "daily",
+      "brand": "蛋蛋購物網（1 萬+ 已售）",
+      "model": "735mL 全瓷內膽陶瓷保溫杯（淺奶咖 · 附茶濾＆吸管）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 251",
+      "verdictBadge": "大杯手搖直接裝 · 不留奶味",
+      "oneLiner": "全瓷內膽裝拿鐵跟茶飲不留異味，735mL 大杯手搖直接裝還省 $5 環保杯折扣！實話提醒：高 25cm 略修長，吸珍珠記得加購 1.2cm 粗吸管。",
+      "specs": [
+        "735mL 大容量",
+        "純陶瓷內膽",
+        "附茶濾＋提把"
+      ],
+      "bestFor": [
+        "每天喝拿鐵或大杯手搖飲、受不了不鏽鋼杯殘留奶垢味的人。",
+        "想花兩百多塊入手高顏值淺奶咖環保杯、又能直接放汽車杯架的通勤族。"
+      ],
+      "avoidIf": [
+        "高度約 25cm 偏修長，放迷你小包會露出一截，較適合手提或放側袋。",
+        "隨附一般吸管，想吸珍珠波霸需加購 1.2cm 粗吸管；陶瓷內膽記得避免重摔。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/6VQSJn5jnY",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=735ml%20%E9%99%B6%E7%93%B7%E4%BF%9D%E6%BA%AB%E6%9D%AF",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=735ml%20%E9%99%B6%E7%93%B7%E4%BF%9D%E6%BA%AB%E6%9D%AF",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/735ml%20%E9%99%B6%E7%93%B7%E4%BF%9D%E6%BA%AB%E6%9D%AF/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-ceramic-tumbler.jpg"
+    },
     {
       "id": "celefit-peach-toneup",
       "category": "beauty",
