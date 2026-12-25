@@ -8,7 +8,7 @@ window.BUYING_GUIDE_CONFIG = {
     "subtitle": "Anni’s Edit · 語安私藏好物誌",
     "handle": "@humanproxy.tw",
     "websiteUrl": "https://humanproxy-tw.netlify.app",
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "liveNote": "☕️ 本週私藏更新：跨年／春節出國必帶雙電壓行熱杯、跑咖輕旅行 3C 與冬季獨居暖心小物，蝦皮現貨＋酷澎隔日到都整理好了！",
     "social": {
       "threads": "https://www.threads.com/@humanproxy.tw",
@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (22)",
+      "label": "全部選物 (23)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "steam-eyemask-daily",
+      "category": "daily",
+      "categoryLabel": "私藏百元小物",
+      "emoji": "🌙",
+      "tint": "daily",
+      "brand": "台灣桃園現貨（4 萬+ 已售）",
+      "model": "平價蒸氣熱敷眼罩（10/30/50片 · 5 種花香）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 79 – 249",
+      "verdictBadge": "1 片 $5 起 · 每日敷不心疼",
+      "oneLiner": "10 片 $79、50 片 $249 平均一片才 $5–$8，適合睡前滑手機或午休消耗用；實話提醒：陸製平替非日本花王原裝，香氣偏淡、怕燙可墊一張面紙。",
+      "specs": [
+        "1 片 $5–$8",
+        "5 種花香可選",
+        "4.8★ 1.4萬評"
+      ],
+      "bestFor": [
+        "每天盯螢幕、睡前滑手機眼睛痠，想找便宜消耗型熱敷眼罩天天敷不心疼的人。",
+        "湊蝦皮免運門檻順手帶 1–3 盒放辦公室午休或出國搭機用。"
+      ],
+      "avoidIf": [
+        "這款是陸製日系包裝平替款（非日本正版花王），重視專櫃細緻香氣與恆溫請直上花王。",
+        "少數片數溫度偏高、且香氣偏淡，眼周怕燙建議墊一張薄面紙使用。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/6VQTGfVUmL",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=%E8%92%B8%E6%B0%A3%E7%9C%BC%E7%BD%A9",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E8%92%B8%E6%B0%A3%E7%9C%BC%E7%BD%A9",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/%E8%92%B8%E6%B0%A3%E7%9C%BC%E7%BD%A9/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-steam-eyemask.jpg"
+    },
     {
       "id": "ceramic-tumbler-735",
       "category": "daily",
