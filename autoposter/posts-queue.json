@@ -100,11 +100,35 @@
       "priority": "normal",
       "category_label": "語安日常｜獨居生活",
       "title": "獨居冬天最幸福的瞬間，其實不用花大錢",
-      "status": "pending",
+      "status": "published",
       "threads_text": "自己住久了發現，讓小套房變舒服的從來不是貴鬆鬆的大傢俱，而是下班回家把白燈關掉、只開一盞暖黃小燈，再泡一杯熱茶的那五分鐘 🕯️\n\n大家冬天回家第一件事都是先開暖氣、先洗澡，還是先躺床滑手機半小時？（我先自首，我常常穿著外套滑到忘記去洗澡 😂）",
       "threads_reply": "",
       "facebook_text": "自己住久了發現，讓租屋處變舒服的從來不是昂貴傢俱，而是下班把刺眼白燈關掉、留一盞暖黃光配一杯熱茶的五分鐘 🕯️\n\n大家冬天回到家第一件事都是做什麼？\n\n#語安日常 #獨居女孩 #租屋生活 #生活儀式感",
-      "facebook_reply": ""
+      "facebook_reply": "",
+      "published_at": "2026-12-25T19:23:05.296Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18409967596201898"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122116290081564393",
+          "with_image": true,
+          "image_count": 1
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17917331349580332",
+          "carousel": false,
+          "image_count": 1,
+          "image_url": "https://i.ibb.co/LDTZR2Sr/humanproxy-LIFE-02.jpg"
+        }
+      },
+      "image_url": "https://i.ibb.co/LDTZR2Sr/humanproxy-LIFE-02.jpg",
+      "image_urls": [
+        "https://i.ibb.co/LDTZR2Sr/humanproxy-LIFE-02.jpg"
+      ]
     },
     {
       "id": "LIFE-03",
