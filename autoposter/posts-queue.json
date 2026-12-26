@@ -161,11 +161,35 @@
       "priority": "normal",
       "category_label": "語安日常｜輕旅行碎念",
       "title": "每次出國收行李都發誓要極簡，最後還是塞滿",
-      "status": "pending",
+      "status": "published",
       "threads_text": "每次出國前三天都跟自己說「這次要走極簡路線，衣服帶三套就好」，結果出發前一晚打開行李箱：\n吹風機、快充頭、行動電源、護手霜、折疊傘、備用袋⋯⋯還沒塞衣服就先佔掉一半空間 ✈️\n\n好奇大家出國行李箱裡，有沒有一樣「別人覺得多餘，但你不帶就超沒安全感」的東西？",
       "threads_reply": "",
       "facebook_text": "每次出國前都發誓要極簡打包，結果出發前一晚還沒放衣服，各種 3C 跟隨身小物就先把行李箱塞滿一半 ✈️\n\n大家出國一定會帶、沒帶會焦慮的必備小物是什麼？留言聊聊！\n\n#語安日常 #出國打包 #輕旅行 #旅遊日常",
-      "facebook_reply": ""
+      "facebook_reply": "",
+      "published_at": "2026-12-26T18:11:43.839Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18109149695456038"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122116616889564393",
+          "with_image": true,
+          "image_count": 1
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18118858040144969",
+          "carousel": false,
+          "image_count": 1,
+          "image_url": "https://i.ibb.co/39rnxrCr/humanproxy-LIFE-03.jpg"
+        }
+      },
+      "image_url": "https://i.ibb.co/39rnxrCr/humanproxy-LIFE-03.jpg",
+      "image_urls": [
+        "https://i.ibb.co/39rnxrCr/humanproxy-LIFE-03.jpg"
+      ]
     },
     {
       "id": "LIFE-04",
