@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (24)",
+      "label": "全部選物 (25)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "kp-fragrance-sachet",
+      "category": "gift",
+      "categoryLabel": "香氛與送禮",
+      "emoji": "🖤",
+      "tint": "gift",
+      "brand": "KP 記憶香氛（官方直營）",
+      "model": "空間香氛包／車用香氛（黑燈芯絨 · 2件$880）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 480（2件 $880）",
+      "verdictBadge": "3 萬+ 已售 · 車用衣櫃兩用",
+      "oneLiner": "黑燈芯絨＋品牌緞帶＋磁吸出風口夾顏值拉滿，SGS 無酒精配方，最推暮光琥珀與茶韻之時！實話提醒：剛拆夾冷氣出風口偏濃，怕暈香建議先掛後照鏡或衣櫃。",
+      "specs": [
+        "磁吸夾＋緞帶兩用",
+        "SGS/IFRA 無酒精",
+        "5.0★ 7,006 評"
+      ],
+      "bestFor": [
+        "想替車內、衣櫃或鞋櫃營造精品飯店感木質／茶香，討厭廉價化學芳香劑的人。",
+        "想找 500 元內男女通殺、自帶高級黑金禮盒質感的送禮安全牌。"
+      ],
+      "avoidIf": [
+        "剛拆封直接夾在密閉車內冷氣出風口味道偏濃，對氣味敏感者建議先掛後照鏡或衣櫃。",
+        "香氛屬於主觀消耗品，拆封即無法退貨，初次入手建議從暮光琥珀／茶韻之時入門。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/1BP0zNihN5",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=KP%E8%A8%98%E6%86%B6%E9%A6%99%E6%B0%9B%20%E9%A6%99%E6%B0%9B%E5%8C%85",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=KP%E8%A8%98%E6%86%B6%E9%A6%99%E6%B0%9B",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/KP%E8%A8%98%E6%86%B6%E9%A6%99%E6%B0%9B/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-kp-sachet.jpg"
+    },
     {
       "id": "iwalk-linkpod4-20w",
       "category": "travel",
