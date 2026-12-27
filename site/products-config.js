@@ -8,7 +8,7 @@ window.BUYING_GUIDE_CONFIG = {
     "subtitle": "Anni’s Edit · 語安私藏好物誌",
     "handle": "@humanproxy.tw",
     "websiteUrl": "https://humanproxy-tw.netlify.app",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "liveNote": "☕️ 本週私藏更新：跨年／春節出國必帶雙電壓行熱杯、跑咖輕旅行 3C 與冬季獨居暖心小物，蝦皮現貨＋酷澎隔日到都整理好了！",
     "social": {
       "threads": "https://www.threads.com/@humanproxy.tw",
@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (23)",
+      "label": "全部選物 (24)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,39 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "iwalk-linkpod4-20w",
+      "category": "travel",
+      "categoryLabel": "跑咖輕旅行 3C",
+      "emoji": "⚡",
+      "tint": "travel",
+      "brand": "iWALK（10 萬+ 已售）",
+      "model": "四代直插式口袋行動電源 Type-C 20W 升級版（錫蘭奶）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 479 – 500",
+      "verdictBadge": "101g 小廢包救星 · 印 Wh 可登機",
+      "oneLiner": "口紅大小 101g 免帶線隨插即充，側邊清楚印 16.2Wh 穩過海關安檢！實話提醒：額定 2800mAh 定位單日救急約充 1 次，用完按兩下關機才不掉電。",
+      "specs": [
+        "101g 直插免線",
+        "20W 快充 (Type-C)",
+        "16.2Wh 可登機"
+      ],
+      "bestFor": [
+        "愛背小廢包出門、討厭帶纏線磚塊行充，只需要單日跑咖／約會救急充電的人。",
+        "跨年／過年出國想多帶一顆輕巧、有清楚 Wh 標示與 BSMI 認證的隨身備用電。"
+      ],
+      "avoidIf": [
+        "額定容量 2800mAh 約充 1 次，重度拍照整天出遊請改帶 10000mAh 大行充。",
+        "只有 Type-C 升級版支援 20W 快充（Lightning 舊版僅 7.5W）；用完請按兩下關機避免待機耗電。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/6VQVv0FFVQ",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=iWALK%20%E5%9B%9B%E4%BB%A3%20%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=iWALK%20%E5%9B%9B%E4%BB%A3%20%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/iWALK%20%E5%9B%9B%E4%BB%A3%20%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-iwalk-pocket.jpg"
+    },
     {
       "id": "steam-eyemask-daily",
       "category": "daily",
