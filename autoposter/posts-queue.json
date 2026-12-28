@@ -250,11 +250,35 @@
       "priority": "normal",
       "category_label": "語安日常｜網購習慣",
       "title": "網購前一定先點「一顆星負評」的人舉手",
-      "status": "pending",
+      "status": "published",
       "threads_text": "我網購有個怪癖：不管商品頁拍得多美、五顆星有多少則，我第一個點的永遠是「一顆星跟兩顆星評價」👀\n\n因為五顆星常常是『出貨很快還沒用』，真正會不會後悔買，全部都藏在一顆星的災情裡——如果連負評的缺點我都能接受，那買回來幾乎就不會踩雷了。\n\n有人跟我一樣逛網拍都先看負評的嗎？🙋‍♀️",
       "threads_reply": "",
       "facebook_text": "不知道大家網購會不會這樣：看到很生火的東西，第一個點的不是商品介紹，而是先切到「一顆星跟兩顆星負評」👀\n\n只要那些真實缺點自己能接受，買回來就很少踩雷！你買東西前最看重什麼指標？\n\n#語安日常 #網購心得 #不踩雷 #生活小習慣",
-      "facebook_reply": ""
+      "facebook_reply": "",
+      "published_at": "2026-12-28T13:10:03.128Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "17963715240324354"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122117207709564393",
+          "with_image": true,
+          "image_count": 1
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18083785535417403",
+          "carousel": false,
+          "image_count": 1,
+          "image_url": "https://i.ibb.co/MxGh186x/humanproxy-LIFE-04.jpg"
+        }
+      },
+      "image_url": "https://i.ibb.co/MxGh186x/humanproxy-LIFE-04.jpg",
+      "image_urls": [
+        "https://i.ibb.co/MxGh186x/humanproxy-LIFE-04.jpg"
+      ]
     },
     {
       "id": "SH-03",
