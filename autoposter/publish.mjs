@@ -57,9 +57,9 @@ const TRACK_ARG = (
   .toLowerCase();
 
 const TRACK_META = {
-  life: { label: "40% 活人生活日常｜跑咖獨居共鳴不帶貨 (life)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
-  shopee: { label: "40% 單品實話選物｜蝦皮直連分潤 (shopee)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
-  guide: { label: "20% 主題避雷懶人包｜官網雙平台比價 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  life: { label: "33% 時事話題活人日常｜共鳴互動 (life)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  shopee: { label: "50% 單品生活選物｜蝦皮直連分潤 (shopee)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
+  guide: { label: "17% 主題避雷懶人包｜官網雙平台比價 (guide)", weekdays: ["一", "二", "三", "四", "五", "六", "日"] },
   b2b: { label: "一三五日｜企業實戰 (b2b)", weekdays: ["一", "三", "五", "日"] },
   news: { label: "週二｜AI 科技前線 (news)", weekdays: ["二"] },
   thu: { label: "週四｜原來 AI 能解這問題 (thu)", weekdays: ["四"] },
@@ -103,9 +103,9 @@ function pickNextPost(queue, requestedTrack = "") {
     }
   }
 
-  // 語安 Anni 三軌活人輪替（40% life / 40% shopee / 20% guide）：
-  // 依已發佈篇數輪序 [life, shopee, life, shopee, guide]，避免連發硬廣像機器人
-  const cycle = ["life", "shopee", "life", "shopee", "guide"];
+  // 語安 Anni 三軌活人輪替（50% shopee / 33% life / 17% guide）：
+  // 依已發佈篇數輪序 [shopee, life, shopee, shopee, life, guide]，提高蝦皮分潤曝光同時維持真人互動感
+  const cycle = ["shopee", "life", "shopee", "shopee", "life", "guide"];
   const doneCount = queue.posts.filter((p) => p.status === "published" || p.status === "partial").length;
   const targetTrack = cycle[doneCount % cycle.length];
 
