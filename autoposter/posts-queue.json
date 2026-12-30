@@ -122,11 +122,35 @@
       "priority": "hot",
       "category_label": "語安碎念｜物價有感",
       "title": "剛剛買一杯拿鐵加一個麵包快兩百五，現在物價真的好誇張",
-      "status": "pending",
+      "status": "published",
       "threads_text": "剛剛去買一杯拿鐵加一個可頌，結帳聽到 245 元的時候愣了一下。\n現在隨便進一間店，沒有兩三百好像真的走不出來欸。\n\n認真問，現在台灣還有什麼「一百塊以內」但會讓你覺得很爽的小確幸？求推薦。",
       "threads_reply": "",
       "facebook_text": "剛剛買一杯拿鐵配一個麵包快兩百五，真的覺得現在物價回不去了。\n\n大家現在還有什麼「一百塊以內」會覺得很幸福的小東西或食物嗎？留言交流一下！\n\n#物價 #台北生活 #日常碎念",
-      "facebook_reply": ""
+      "facebook_reply": "",
+      "published_at": "2026-12-30T20:19:05.314Z",
+      "results": {
+        "threads": {
+          "ok": true,
+          "id": "18123364628280812"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1475821682283606_122118102069564393",
+          "with_image": true,
+          "image_count": 1
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18119305222877651",
+          "carousel": false,
+          "image_count": 1,
+          "image_url": "https://i.ibb.co/hJLDkv1P/humanproxy-LIFE-06.jpg"
+        }
+      },
+      "image_url": "https://i.ibb.co/hJLDkv1P/humanproxy-LIFE-06.jpg",
+      "image_urls": [
+        "https://i.ibb.co/hJLDkv1P/humanproxy-LIFE-06.jpg"
+      ]
     },
     {
       "id": "SH-13",
