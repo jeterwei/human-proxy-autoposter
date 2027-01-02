@@ -8,7 +8,7 @@ window.BUYING_GUIDE_CONFIG = {
     "subtitle": "Anni’s Edit · 語安私藏好物誌",
     "handle": "@humanproxy.tw",
     "websiteUrl": "https://humanproxy-tw.netlify.app",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2027-01-02",
     "liveNote": "☕️ 本週私藏更新：跨年／春節出國必帶雙電壓行熱杯、跑咖輕旅行 3C 與冬季獨居暖心小物，蝦皮現貨＋酷澎隔日到都整理好了！",
     "social": {
       "threads": "https://www.threads.com/@humanproxy.tw",
@@ -50,7 +50,7 @@ window.BUYING_GUIDE_CONFIG = {
     },
     {
       "id": "all",
-      "label": "全部選物 (25)",
+      "label": "全部選物 (31)",
       "accent": "all"
     }
   ],
@@ -111,6 +111,204 @@ window.BUYING_GUIDE_CONFIG = {
     }
   },
   "products": [
+    {
+      "id": "reecho-moon-chair",
+      "category": "travel",
+      "categoryLabel": "跑咖輕旅行 3C",
+      "emoji": "⛺",
+      "tint": "travel",
+      "brand": "REECHO OUTDOOR（3 萬+ 已售）",
+      "model": "四檔可調高背月亮椅（露營椅／午休躺椅 · 附收納袋）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 249 – 419（券後價）",
+      "verdictBadge": "4.9★ 9,373 評 · 4 檔 160° 躺椅",
+      "oneLiner": "兩三百塊就能擁有高背四檔可調月亮椅！100°–160° 坐躺自由切換、加粗防後翻鋼架承重 120kg，露營看海或放陽台午休都超鬆；實話提醒：高背收納長度約 95cm，機車前踏板載不太下，下單前看清楚固定款或四檔款。",
+      "specs": [
+        "4 檔 100°–160° 可調",
+        "120kg 高承重防後翻",
+        "附收納袋 · 桃園現貨"
+      ],
+      "bestFor": [
+        "週末露營野餐、海邊看日落，或想在租屋處陽台／辦公室放一張百元平價高背午休躺椅的人。",
+        "偏好大地卡其／溫柔米色美學，又希望有頭靠支撐與側邊置物袋的懶人舒適派。"
+      ],
+      "avoidIf": [
+        "高背／四檔款收折後長度約 93–95cm，適合汽車後車廂或放家裡，騎機車腳踏墊不好載。",
+        "規格選項多達 18 種（短版／固定高背／四檔可調／太空棉加厚／附腿托），下單前記得核對清楚以免買錯版本。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/1W20sEsW0U",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=%E5%9B%9B%E6%AA%94%20%E9%AB%98%E8%83%8C%E6%9C%88%E4%BA%AE%E6%A4%85",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E5%9B%9B%E6%AA%94%20%E9%AB%98%E8%83%8C%E6%9C%88%E4%BA%AE%E6%A4%85",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/%E5%9B%9B%E6%AA%94%20%E9%AB%98%E8%83%8C%E6%9C%88%E4%BA%AE%E6%A4%85/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-reecho-chair.jpg"
+    },
+    {
+      "id": "mykidz-mini-stroller",
+      "category": "travel",
+      "categoryLabel": "跑咖輕旅行 3C",
+      "emoji": "🛞",
+      "tint": "travel",
+      "brand": "Mykidz（台中代理 · BSMI 認證）",
+      "model": "mini 升級款 可登機嬰兒推車（可可色／伯爵黑 · 附拉桿）",
+      "priceBand": "2k_5k",
+      "priceText": "NT$ 2,850 – 3,680",
+      "verdictBadge": "5.0★ 2,413 評 · 可登機放機車",
+      "oneLiner": "不到三千塊就有歐系可可奶茶顏值！單手秒收 58×42×22cm 可登機＋放機車前踏板，還自帶隱藏拉桿像行李箱拖著走；實話提醒：淨重 7kg 比超輕傘車略沉但更穩，登機前仍須確認各家廉航手提規定。",
+      "specs": [
+        "7kg 附隱藏拉桿",
+        "110°–175° 可平躺",
+        "BSMI R55501 認證"
+      ],
+      "bestFor": [
+        "預算三千內想找高顏值可可色、能帶出國登機、平常也能放機車前踏板與小車後廂的爸媽。",
+        "重視台灣代理保固 12 個月、BSMI 檢驗合格、且希望四輪避震好推承重到 22kg 的家庭。"
+      ],
+      "avoidIf": [
+        "淨重 7kg，若常需要獨自扛推車爬多層沒電梯公寓，可能會比 4–5kg 極輕傘車有感。",
+        "貨運僅送達一樓且輪子屬消耗品不在保固內；每家航空公司手提行李規定不同，搭機前務必先確認。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/9ph8lOO3T3",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=Mykidz%20mini%20%E6%8E%A8%E8%BB%8A",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=Mykidz%20mini%20%E6%8E%A8%E8%BB%8A",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/Mykidz%20mini%20%E6%8E%A8%E8%BB%8A/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-mykidz-stroller.jpg"
+    },
+    {
+      "id": "shopee-xiaobian-tissue",
+      "category": "daily",
+      "categoryLabel": "私藏百元小物",
+      "emoji": "🧧",
+      "tint": "daily",
+      "brand": "蝦皮直營（小時送 · 台灣製）",
+      "model": "蝦小編「揪探吉」抽取式衛生紙（150抽/包 · 可丟馬桶）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 6 / 包（原價 $20）",
+      "verdictBadge": "1 包 $6 台灣製 · 150 抽可沖馬桶",
+      "oneLiner": "150 抽台灣製 100% 原生紙漿居然只要 $6！可愛「揪探吉」達摩包裝擺客廳超喜氣、不添加螢光劑還可適量丟馬桶；實話提醒：蝦皮直營環保無包裝出貨，單買運費不划算，搭日常補貨湊單最省。",
+      "specs": [
+        "NT$ 6 / 150抽",
+        "台灣製原生紙漿",
+        "可分散丟馬桶"
+      ],
+      "bestFor": [
+        "租屋族或家庭在蝦皮直營買日用品想順手湊免運，囤幾包 $6 高 CP 台灣製衛生紙的人。",
+        "新年／開工想在客廳或辦公桌放一包可愛「揪探吉」討喜氣、且廁所也要能直接沖馬桶的人。"
+      ],
+      "avoidIf": [
+        "蝦皮直營採「環保無包裝」裸包出貨（無外紙箱），在意運送外袋微折痕或想送禮者先斟酌。",
+        "屬於日常清爽柔順款（非 4–5 層超厚紙巾），擦重油污建議用廚房紙巾；丟馬桶請適量分次沖。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/gSt6YfArm",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=150%E6%8A%BD%20%E8%A1%9B%E7%94%9F%E7%B4%99",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=150%E6%8A%BD%20%E8%A1%9B%E7%94%9F%E7%B4%99",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/150%E6%8A%BD%20%E8%A1%9B%E7%94%9F%E7%B4%99/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-shopee-tissue.jpg"
+    },
+    {
+      "id": "xme-hanging-tissue",
+      "category": "home",
+      "categoryLabel": "獨居質感布置",
+      "emoji": "🧻",
+      "tint": "home",
+      "brand": "黃小鴨生活百貨（200 萬+ 已售）",
+      "model": "XME 1680張大容量 懸掛式抽紙（5層加厚 · 10包一箱附掛勾）",
+      "priceBand": "under2k",
+      "priceText": "整箱 10 包優惠（領券省更多）",
+      "verdictBadge": "5.0★ 19.4萬評 · 一包頂五包",
+      "oneLiner": "愛馬仕橘極簡包裝掛牆超省桌面空間！每包 336 抽（1680 張）5 層加厚原生木漿無香不掉屑；實話提醒：最低 10 包一箱出貨、超商限 1 箱且不可加購他物，每箱只附 1 個掛勾。",
+      "specs": [
+        "1680張/包 (5層)",
+        "壁掛不佔桌面",
+        "5.0★ 19.4萬評"
+      ],
+      "bestFor": [
+        "租屋小套房或桌面空間有限，想把衛生紙掛在牆上、洗手台或廚房旁隨抽隨用的人。",
+        "懶得天天補衛生紙，想一次囤 10 包大份量 5 層加厚原生木漿抽紙的小資家庭／獨居族。"
+      ],
+      "avoidIf": [
+        "賣場為單包計價、最低購買 10 包（整箱出貨），超商／店到店每單上限 1 箱且不能加購其他商品。",
+        "每箱僅附贈 1 個掛勾，若客廳、浴室、廚房都要掛記得自備無痕掛勾；5 層加厚紙質請勿直接丟入馬桶。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/2VuUpCRE3F",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=%E6%87%B8%E6%8E%9B%E5%BC%8F%E6%8A%BD%E7%B4%99",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E6%87%B8%E6%8E%9B%E5%BC%8F%E6%8A%BD%E7%B4%99",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/%E6%87%B8%E6%8E%9B%E5%BC%8F%E6%8A%BD%E7%B4%99/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-hanging-tissue.jpg"
+    },
+    {
+      "id": "bamboo-cotton-swabs",
+      "category": "daily",
+      "categoryLabel": "私藏百元小物",
+      "emoji": "🤍",
+      "tint": "daily",
+      "brand": "Queen女王至尚（40萬+ 已售）",
+      "model": "竹軸純棉雙頭棉花棒（100支/包 · 無螢光劑）",
+      "priceBand": "under500",
+      "priceText": "NT$ 1 / 包（最低 2 包）",
+      "verdictBadge": "40 萬+ 已售 · 湊免運神物",
+      "oneLiner": "1 包 100 支居然只要 1 塊！優等脫脂棉頭飽滿不亂掉棉絮、竹軸硬挺不易彎斷，日常修眼線清鍵盤超好用。實話提醒：簡易透明裸袋裝需自備收納罐，且非醫療滅菌用，建議搭免運券一次囤最划算。",
+      "specs": [
+        "100支/包 竹軸雙頭",
+        "無螢光劑脫脂棉",
+        "4.9★ 7,404 評"
+      ],
+      "bestFor": [
+        "化妝修飾眼線唇妝、日常清潔或清耳機鍵盤縫隙，消耗量大的高 CP 囤貨族。",
+        "蝦皮結帳差一點湊免運門檻，想順手帶幾包完全不心痛的日常必備消耗品。"
+      ],
+      "avoidIf": [
+        "是簡易透明袋裝（沒有塑膠硬盒），收到需要自己倒進收納罐或夾鏈袋才防塵防潮。",
+        "商品非醫療滅菌等級（自動化包裝 ±5% 誤差），勿用於開放性傷口；單買 2 包加運費不划算，請搭免運或跟賣場其他日用品合購。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/8AYnfuUuRZ",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=%E7%AB%B9%E8%BB%B8%E6%A3%89%E8%8A%B1%E6%A3%92%20100%E6%94%AF",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E7%AB%B9%E8%BB%B8%E6%A3%89%E8%8A%B1%E6%A3%92",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/%E7%AB%B9%E8%BB%B8%E6%A3%89%E8%8A%B1%E6%A3%92/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-cotton-swabs.jpg"
+    },
+    {
+      "id": "maigoole-salicylic-pads",
+      "category": "beauty",
+      "categoryLabel": "女生美髮保養",
+      "emoji": "🫧",
+      "tint": "beauty",
+      "brand": "玫黛琳 MAIGOOLE（30 萬+ 已售）",
+      "model": "水楊酸控油清潔棉片（50片/盒 · 日常型／加強型）",
+      "priceBand": "under2k",
+      "priceText": "NT$ 100 – 150（單片 $2–$3）",
+      "verdictBadge": "1 片 $2 起 · 黑頭閉口濕敷",
+      "oneLiner": "蝦皮賣破 30 萬片！一片才 $2–$3、雙面設計（紋理面二次清潔／平滑面濕敷 3–5 分鐘），油肌鼻頭粉刺很有感；實話提醒：最低下單 50 片起，含水楊酸敏感肌先從日常型開始並加強保濕防曬。",
+      "specs": [
+        "1 片 $2–$3 (50片起)",
+        "日常型／加強型",
+        "4.9★ 1,990 評"
+      ],
+      "bestFor": [
+        "油肌、混合肌容易長鼻頭黑頭、下巴閉口粉刺，想找百元高 CP 日常二次清潔／濕敷棉片的人。",
+        "想趁高雄台灣現貨隔日到貨、先用 50 片日常型試水溫的酸類保養新手。"
+      ],
+      "avoidIf": [
+        "賣場單片計價但「最低購買數量為 50 片」（即一盒約 $100–$150），下單時別被單片價嚇到。",
+        "含水楊酸成分，極度乾肌或屏障受損敏感肌請先局部測試、從日常型開始，且使用期間務必加強保濕與白天防曬。"
+      ],
+      "shopeeUrl": "https://s.shopee.tw/9V4BGROde4",
+      "coupangUrl": "https://www.tw.coupang.com/search?q=%E6%B0%B4%E6%A5%8A%E9%85%B8%E6%A3%89%E7%89%87",
+      "yahooUrl": "https://tw.buy.yahoo.com/search/product?p=%E6%B0%B4%E6%A5%8A%E9%85%B8%E6%A3%89%E7%89%87",
+      "rakutenUrl": "https://www.rakuten.com.tw/search/%E6%B0%B4%E6%A5%8A%E9%85%B8%E6%A3%89%E7%89%87/",
+      "isShopeeAff": true,
+      "isAffiliatesOneAuto": true,
+      "image": "images/prod-salicylic-pads.jpg"
+    },
     {
       "id": "kp-fragrance-sachet",
       "category": "gift",
